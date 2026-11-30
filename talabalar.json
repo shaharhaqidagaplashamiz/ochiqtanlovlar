@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note_uz": "Özbekistonda öqiyotgan talabalar qatnaşa oladigan xalqaro tanlovlar: davlat çeklovi yöq, talabalar uçun alohida toifa yoki sovrin bor yoki talabalar hamma bilan teng qatnaşadi.",
   "note_en": "International competitions that students studying in Uzbekistan can enter: no country restriction, and either a student category/prize or students compete on equal terms.",
   "items": [
@@ -336,62 +336,6 @@
       "verified": "verified",
       "verified_uz": "tekşirilgan (rasmiy sayt va qoidalar)",
       "fee_usd": 67
-    },
-    {
-      "added": "2026-10-26",
-      "updated": "2026-10-31",
-      "check_date": "2026-10-30",
-      "status": "closed",
-      "results_date": "2026-11-30",
-      "flags": [
-        "Closes 30 October, 15:00 CET"
-      ],
-      "flags_uz": [
-        "30-oktyabr, 15:00 CET da yopiladi"
-      ],
-      "id": "stu-tactical-urbanism-now",
-      "name": "Tactical Urbanism NOW!",
-      "organizer": "Terraviva Competitions",
-      "group": "urbanism",
-      "is_free": false,
-      "kind": "ideas",
-      "level": "open_all",
-      "popularity": 3,
-      "official_url": "https://www.terravivacompetitions.com/tactical-urbanism-competition-2026/",
-      "registration_deadline": "2026-10-30",
-      "submission_deadline": "2026-10-30",
-      "registration_deadline_at": "2026-10-30T14:00:00Z",
-      "submission_deadline_at": "2026-10-30T14:00:00Z",
-      "deadline_tz": "Europe/Rome",
-      "deadline_time_exact": true,
-      "fee_current": "129 €",
-      "fee_current_uz": "129 €",
-      "fee_text": "Early 59 €, standard 89 €, late 129 € (25.09–30.10).",
-      "fee_text_uz": "Erta 59 €, odatiy 89 €, keçki 129 € (25.09–30.10).",
-      "prize_text": "Prize pool 10,000 $: 1st 5,000 $, 2nd 2,000 $, 3rd 1,000 $ (paid in € at 1 € = 1.25 $); 5 golden mentions (free membership), 10 honourable mentions (free competition); no separate student prize — students compete on equal terms.",
-      "prize_text_uz": "Sovrin fondi 10 000 $: 1-örin 5 000 $, 2-örin 2 000 $, 3-örin 1 000 $ (1 € = 1,25 $ kursida yevroda töländi); 5 ta oltin yorliq (bepul a'zolik), 10 ta faxriy yorliq (bepul tanlov); alohida talaba sovrini yöq — talabalar teng şartda qatnaşadi.",
-      "team": "Students, architects, urban planners, designers, artists and engineers; individuals or teams.",
-      "team_uz": "Talabalar, arxitektorlar, şaharsozlar, dizaynerlar, rassom va muhandislar; yakka yoki jamoa.",
-      "deliverables": "Two A1 horizontal panels + 250–500 word text.",
-      "deliverables_uz": "Ikkita gorizontal A1 panel + 250–500 sözlik matn.",
-      "language": "English",
-      "language_uz": "Ingliz tili",
-      "submission_type": "new_design",
-      "key_points_en": [
-        "Quick, low-cost interventions that change city streets",
-        "Open to students; urbanism topic",
-        "Registration and submission both close 30 October at 15:00 CET"
-      ],
-      "key_points_uz": [
-        "Şahar köçalarini özgartiradigan tez va arzon aralaşuvlar",
-        "Talabalar qatnaşa oladi; şaharsozlik mavzusi",
-        "Röyxat ham, topşiriş ham 30-oktyabr soat 15:00 CET da yopiladi"
-      ],
-      "summary_en": "Urban ideas competition on tactical urbanism — temporary, low-cost changes to public space.",
-      "summary_uz": "Taktik urbanizm — jamoat joylarini vaqtinça va arzon özgartiriş — böyiça şaharsozlik ğoyalari tanlovi.",
-      "verified": "verified",
-      "verified_uz": "tekşirilgan (rasmiy sayt)",
-      "fee_usd": 139
     },
     {
       "added": "2026-10-26",
@@ -1036,6 +980,14 @@
       "added": [],
       "closed": [],
       "notes": "Unattended run: WebFetch permission requests timed out again (Buildner Vancouver Tall Challenge, eVolo); web search returned titles only, so no re-verification and no new calls added (UIA-HYP Cup 2026, 12th CBCA student competition, Inspireli seen in listings but unverifiable). No final deadlines passed yet; Vancouver Tall Challenge and Kinderspace #4 close 30.11 23:59 UTC; Tactical Urbanism NOW! stays closed (drop on next run)."
+    },
+    {
+      "date": "2026-11-30",
+      "checked": 0,
+      "fixed": 0,
+      "added": [],
+      "closed": [],
+      "notes": "Unattended run: WebFetch permission requests timed out again (eVolo, Buildner Valli, Terraviva Rural Housing II, Volume Zero UNBOX, competitions.archi student list); web search returned titles only, so no re-verification and no new calls added (UIA-HYP Cup 2026, 12th CBCA student competition, 11th Inspireli Awards seen in listings but unverifiable). Dropped Tactical Urbanism NOW! (closed >30 days). Vancouver Tall Challenge and Kinderspace #4 close today 30.11 23:59 UTC."
     }
   ]
 }
