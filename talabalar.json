@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note_uz": "Özbekistonda öqiyotgan talabalar qatnaşa oladigan xalqaro tanlovlar: davlat çeklovi yöq, talabalar uçun alohida toifa yoki sovrin bor yoki talabalar hamma bilan teng qatnaşadi.",
  "note_en": "International competitions that students studying in Uzbekistan can enter: no country restriction, and either a student category/prize or students compete on equal terms.",
  "items": [
@@ -399,9 +399,9 @@
   },
   {
    "added": "2026-10-26",
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "check_date": "2026-10-30",
-   "status": "open",
+   "status": "closed",
    "results_date": "2026-12-23",
    "flags": [
     "Registration closed 6 December; registered teams submit by today, 13 December"
@@ -750,14 +750,6 @@
  ],
  "log": [
   {
-   "date": "2026-11-06",
-   "checked": 0,
-   "fixed": 0,
-   "added": [],
-   "closed": [],
-   "notes": "Unattended run: WebFetch permission requests timed out again (6 official pages + Competitions.archi student list), so open items were not re-verified and no new calls added; web search returned titles only (UIA-HYP Cup 2026 listings seen on Bustler/StudentCompetitions/ArchDaily, details unverifiable). No final deadlines passed; Tactical Urbanism NOW! stays listed as closed (within 30 days). Today: Micro Living registration closes 18:29 UTC. Upcoming: Museum of Emotions #9 fee tier 12.11, Rural Housing II tier and UNBOX registration 13.11."
-  },
-  {
    "date": "2026-11-07",
    "checked": 0,
    "fixed": 1,
@@ -996,6 +988,16 @@
    "added": [],
    "closed": [],
    "notes": "Unattended run: WebFetch permission requests timed out again for all 7 open official pages (Buildner, eVolo, Kaira Looro, Terraviva, PA Academy, F-MAJ), so no re-verification and no additions. No item passed its final deadline; closed items all under 30 days old, kept. Fixed Uzbek spelling 'nashr'->'naşr' in two items; CartesianForms flag now says submission closes today (13.12)."
+  },
+  {
+   "date": "2026-12-14",
+   "checked": 0,
+   "fixed": 0,
+   "added": [],
+   "closed": [
+    "CartesianForms: Architecture Reimagined"
+   ],
+   "notes": "Unattended run: WebFetch permission requests timed out again for all 7 open official pages (eVolo, Buildner x3, Kaira Looro, Terraviva, F-MAJ), so no re-verification and no additions (search only listed ArchDaily Student Project Awards 2027, AIA COTE students 2027 (likely North-America-only), IIDA 2027 — unverifiable without fetch). CartesianForms closed (submission 13.12 passed). Closed items all under 30 days old, kept."
   }
  ]
 }
