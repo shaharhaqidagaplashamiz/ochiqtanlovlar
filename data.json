@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "competitions": [
   {
    "id": "klodnica-boulevards-gliwice",
@@ -419,7 +419,7 @@
    "summary_en": "Terraviva urban-regeneration ideas competition to turn a former industrial site in Brugnera (Italy) into a new district; 30,000 prize pool (currency ambiguous: € on page, USD per footnote).",
    "summary_uz": "Brugnera (Italiya)dagi sobiq sanoat hududini yangi mavzega aylantiriş böyiça Terraviva ğoyalar tanlovi; mukofot fondi 30 000 (valyuta noaniq: sahifada €, izohda USD).",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-12-13",
@@ -538,7 +538,7 @@
    "summary_en": "Low-cost Archiol ideas competition for a people-centred smart-city master plan; prizes depend on participation.",
    "summary_uz": "Insonga yönaltirilgan aqlli şahar boş rejasi uçun arzon Archiol ğoyalar tanlovi; mukofotlar iştirokçilar soniga boğliq.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-12-01",
@@ -596,7 +596,7 @@
    "summary_en": "Archiol ideas competition to turn neglected urban rivers into resilient public parks.",
    "summary_uz": "E'tibordan çetda qolgan şahar daryolarini bardoşli jamoat boğlariga aylantiriş böyiça Archiol ğoyalar tanlovi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-12-04",
@@ -1667,7 +1667,7 @@
    "summary_en": "Design a quiet observation tower for reflection on Latvia's Baltic coast near Cape Kolka. Prize fund €10,000.",
    "summary_uz": "Latviyaning Kolka burni yaqinidagi Boltiq sohilida tafakkur uçun sokin kuzatuv minorasini loyihalaş. Mukofot jamğarmasi 10 000 €.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-10-23",
@@ -1783,7 +1783,7 @@
    "summary_en": "Design an open-air timber yoga pavilion beneath a historic oak in the Italian countryside. Prize fund €8,000.",
    "summary_uz": "Italiya qişloğida tarixiy eman ostida oçiq havodagi yoğoç yoga pavilyonini loyihalaş. Mukofot jamğarmasi 8 000 €.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-11-06",
@@ -1841,7 +1841,7 @@
    "summary_en": "Visual-only ideas competition for a museum whose two halls evoke contrasting emotions. Prize fund €8,000.",
    "summary_uz": "Ikki zali qarama-qarşi his-tuyğularni uyğotadigan muzey uçun faqat vizual ğoyalar tanlovi. Mukofot jamğarmasi 8 000 €.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-11-14",
@@ -1957,7 +1957,7 @@
    "summary_en": "Design a small sustainable wine tasting room for an organic cooperative in Piedmont's Colli Tortonesi. Prize fund €10,000.",
    "summary_uz": "Pyemont Colli Tortonesi hududidagi organik kooperativ uçun kiçik barqaror vino degustatsiya zalini loyihalaş. Mukofot jamğarmasi 10 000 €.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-10-27",
@@ -2018,7 +2018,7 @@
    "summary_en": "Project competition to turn part of the historic Cantoni cotton mill in Bellano (Lake Como) into a museum and cultural hub; winners advance to the €50,000 Buildner Medal final.",
    "summary_uz": "Bellanodagi (Komo köli) tarixiy Cantoni paxta fabrikasining bir qismini muzey va madaniy markazga aylantiriş böyiça loyiha tanlovi; ğoliblar 50 000 € lik Buildner Medal finaliga çiqadi.",
    "verified": "verified (official page found at /cottonmill/; single-payment and student fees not displayed)",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-12-04",
@@ -2081,7 +2081,7 @@
    "summary_en": "Annual award for unbuilt architectural designs in three size categories, with a €50,000 prize fund.",
    "summary_uz": "Uç ölçam toifasidagi qurilmagan arxitektura loyihalari uçun yillik mukofot, mukofot jamğarmasi 50 000 €.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-10-26",
@@ -2539,7 +2539,7 @@
    "submission_deadline": "2026-12-16",
    "deadline_note": "Submission 23:59 GMT-7 as now stated on the official page (fixed UTC-7; FAQ/brief earlier called it PDT); year inferred from '2026 open call'; results Feb 4 (2027 inferred)",
    "results_date": "2027-02-04",
-   "fee_text": "Regular (8 Oct–4 Nov) $245, reduced to $175 (ended); advanced (5 Nov–2 Dec) list price $295, now shown reduced to $175; last minute (3–16 Dec) $345; per team up to 4; includes AI course",
+   "fee_text": "Regular (8 Oct–4 Nov) $245, reduced to $175 (ended); advanced (5 Nov–2 Dec) list price $295, reduced to $175 (ended); last minute (3–16 Dec) $345; per team up to 4; includes AI course",
    "fee_current": "USD 345 per team (Last Minute Call, 3–16 Dec 2026)",
    "prize_text": "USD 10,000: 1st $6,000, 2nd $2,000, 3rd $1,000, Gaudí Foundation Design Award $1,000; 10 honourable mentions, 50 finalists",
    "submission_type": "new_design",
@@ -2561,10 +2561,10 @@
    "summary_en": "AI-assisted design competition with the Antoni Gaudí Foundation for a market, digital culture centre and plaza near Sagrada Família. USD 10,000 in prizes.",
    "summary_uz": "Antoni Gaudi jamğarmasi bilan AI yordamida loyihalaş tanlovi: Sagrada Familia yaqinida bozor, raqamli madaniyat markazi va maydon. Mukofotlar 10 000 AQŞ dollari.",
    "verified": "verified (dates on page lack year; deadline time from FAQ)",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
-   "updated": "2026-12-04",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2026-12-17T06:59:00Z",
    "submission_deadline_at": "2026-12-17T06:59:00Z",
    "deadline_tz": "Etc/GMT+7",
@@ -2578,7 +2578,7 @@
    "team_uz": "18 yoşdan oşgan har kim; yakka yoki 4 kişigaça jamoa; har bir jamoa uçun bitta badal",
    "deliverables_uz": "1 ta A1 planşet (JPEG, topşiriqqa köra köpi bilan 15 MB, FAQ'ga köra 10 MB; öng pastki burçakda faqat buyurtma raqami, ism va logotipsiz) + Gaudí jamğarmasi mukofoti uçun ixtiyoriy A4 planşet (JPEG, köpi bilan 10 MB); planşetlardagi barça matn ingliz tilida",
    "language_uz": "Ingliz tili (planşetlardagi matn ingliz tilida bölişi şart; topşiriq ispan tilida ham bor)",
-   "fee_text_uz": "Oddiy (8-okt – 4-noy) 245 $, 175 $ ga tuşirilgan edi (tugagan); oldindan (5-noy – 2-dek) asl narx 295 $, hozir 175 $ ga tuşirilgan; sönggi daqiqa (3–16-dek) 345 $; 4 kişigaça jamoa uçun; sun'iy intellekt kursi kiritilgan",
+   "fee_text_uz": "Oddiy (8-okt – 4-noy) 245 $, 175 $ ga tuşirilgan edi (tugagan); oldindan (5-noy – 2-dek) asl narx 295 $, 175 $ ga tuşirilgan edi (tugagan); sönggi daqiqa (3–16-dek) 345 $; 4 kişigaça jamoa uçun; sun'iy intellekt kursi kiritilgan",
    "deadline_note_uz": "Rasmiy sahifaga köra topşiriş 23:59 GMT−7 gaça (qat'iy UTC−7; FAQ va topşiriqda avval PDT deb yozilgan); yil '2026 open call' yozuvidan aniqlangan; natijalar 4-fevral (2027-yil deb taxmin qilinadi)",
    "fee_current_uz": "Jamoa uçun 345 USD (sönggi daqiqa tarifi, 2026-yil 3–16-dekabr)",
    "flags_uz": [
@@ -2844,7 +2844,7 @@
    "submission_deadline": "2026-12-30",
    "results_date": null,
    "fee_text": "Early Bird USD 29 until 2026-10-30; Standard USD 49 until 2026-11-30; Late USD 69 until 2026-12-20 (10% coupon advertised on page)",
-   "fee_current": "USD 69 (Late, until 2026-12-20)",
+   "fee_current": "USD 49 shown in the shop (schedule lists Late USD 69 until 2026-12-20; check at checkout)",
    "prize_text": "No cash: winner gets interview feature and certificate; 4 runners-up get publication and certificate; shortlist in online gallery; participation certificates",
    "submission_type": "new_design",
    "team": "Students and professionals worldwide; team size not stated",
@@ -2852,13 +2852,13 @@
    "language": "English (not stated; page in English)",
    "key_points_en": [
     "New design: modular maker-space pavilion up to 150 m² with workshop, tool library, social hub, accessible WC",
-    "Standard USD 49 ended 30 Nov 2026; now Late USD 69 until 20 Dec",
+    "Shop price still shows USD 49, although the schedule lists Late USD 69 (1–20 Dec 2026); check the price at checkout",
     "Single A1 PDF board; submission by 30 Dec 2026",
     "No cash prize — recognition and publication only"
    ],
    "key_points_uz": [
     "Yangi loyiha: 150 m² gaça modulli ustaxona-pavilyon (ustaxona, asboblar kutubxonasi, ijtimoiy markaz, imkoniyati çeklangan şaxslar uçun hojatxona)",
-    "49 USD lik standart tarif 2026-yil 30-noyabrda tugadi; hozir keçki tarif 69 USD 20-dekabrgaça",
+    "Saytda narx hali ham 49 USD körsatilgan, jadvalda esa keçki tarif 69 USD (2026-yil 1–20-dekabr); tölaşdan oldin narxni tekşiring",
     "Bitta A1 PDF planşet; topşiriş 2026-yil 30-dekabrgaça",
     "Pul mukofoti yöq — faqat e'tirof va naşr"
    ],
@@ -2869,7 +2869,7 @@
    "check_date": "2026-12-14",
    "status": "open",
    "added": "2026-10-13",
-   "updated": "2026-12-01",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2026-12-20T23:59:00Z",
    "submission_deadline_at": "2026-12-30T23:59:00Z",
    "deadline_tz": "UTC",
@@ -2884,7 +2884,7 @@
    "deliverables_uz": "1 ta A1 taqdimot planşet, PDF",
    "language_uz": "Ingliz tili (körsatilmagan; sahifa ingliz tilida)",
    "fee_text_uz": "Erta 29 USD 2026-10-30 gaça; standart 49 USD 2026-11-30 gaça; keçki 69 USD 2026-12-20 gaça (sahifada 10% çegirma kuponi e'lon qilingan)",
-   "fee_current_uz": "69 USD (keçki, 2026-12-20 gaça)",
+   "fee_current_uz": "Saytda 49 USD körsatilgan (jadval böyiça keçki tarif 69 USD, 2026-12-20 gaça; tölaşdan oldin tekşiring)",
    "flags_uz": [],
    "verified_uz": "tekşirilgan",
    "deadline_note_uz": "Rasmiy sahifada aniq vaqt körsatilmagan; taşkilotçi vaqti bilan 23:59 deb olindi — bir kun oldin topşiring."
@@ -3112,7 +3112,7 @@
    "summary_en": "Multi-discipline international awards accepting built and concept projects, with fees rising from USD 140.",
    "summary_uz": "Qurilgan va konseptual loyihalarni qabul qiluvçi köp yönalişli xalqaro mukofot; tölov 140 dollardan boşlanadi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-11-14",
@@ -3236,7 +3236,7 @@
    "summary_en": "Helsinki-based paid award for completed architecture, interior and design projects.",
    "summary_uz": "Yakunlangan arxitektura, interyer va dizayn loyihalari uçun Xelsinki asosidagi pullik mukofot.",
    "verified": "partially verified: fees confirmed on official page; tier dates and completion cut-off ambiguous between official page and archup",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-13",
    "updated": "2026-12-04",
@@ -3454,7 +3454,7 @@
    "submission_deadline": "2027-01-27",
    "deadline_note": "Beijing time, no clock time stated. Each tier has its own payment+submission deadline: Regular entries must pay and submit by 2026-11-11; Extended tier (2026-11-12 to 2027-01-27) by 2027-01-27",
    "results_date": "2027-03-31",
-   "fee_text": "Per entry excl. tax: Early RMB 2,850 (closed); Regular RMB 3,680 (closed 2026-11-11); Extended RMB 4,680 (2026-11-12 to 2027-01-27)",
+   "fee_text": "Per entry excl. tax: Early RMB 2,850 (closed); Regular RMB 3,680 (closed 2026-11-11); Extended RMB 4,680 (2026-11-12 to 2027-01-27). Identity-verified Designverse users get the fee for one entry waived",
    "fee_current": "RMB 4,680 (Extended tier, until 2027-01-27)",
    "prize_text": "Nomination, Special Honor, Jury Grand Award and Beyond Awards (up to 22); trophies, certificates, yearbook (no cash)",
    "submission_type": "both",
@@ -3476,10 +3476,10 @@
    "summary_en": "Chinese space/architecture design awards accepting completed and concept projects.",
    "summary_uz": "Yakunlangan va konsept loyihalarni qabul qiluvçi Xitoy makon/arxitektura dizayni mukofoti.",
    "verified": "verified",
-   "check_date": "2026-12-14",
-   "status": "remove",
+   "check_date": "2026-12-15",
+   "status": "open",
    "added": "2026-10-13",
-   "updated": "2026-12-13",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2027-01-27T15:59:00Z",
    "submission_deadline_at": "2027-01-27T15:59:00Z",
    "deadline_tz": "Asia/Shanghai",
@@ -3493,15 +3493,13 @@
    "team_uz": "Asosiy mas'uliyat va mualliflik huquqiga ega firmalar yoki şaxslar; birgalikdagi işlarga ruxsat",
    "deliverables_uz": "Dizayn tavsifi + suv belgisiz yuqori sifatli JPG; email orqali röyxatdan ötişda biznes litsenziyasi nusxasi talab qilinadi",
    "language_uz": "Xitoy/ingliz tili (qoidalar asosan xitoy tilida)",
-   "fee_text_uz": "Har bir iş uçun, soliqsiz: erta 2 850 RMB (yopilgan); oddiy 3 680 RMB (2026-11-11 da yopilgan); uzaytirilgan 4 680 RMB (2026-11-12 dan 2027-01-27 gaça)",
+   "fee_text_uz": "Har bir iş uçun, soliqsiz: erta 2 850 RMB (yopilgan); oddiy 3 680 RMB (2026-11-11 da yopilgan); uzaytirilgan 4 680 RMB (2026-11-12 dan 2027-01-27 gaça). Şaxsi tasdiqlangan Designverse foydalanuvçilari uçun bitta işning badali olinmaydi",
    "deadline_note_uz": "Pekin vaqti, soat körsatilmagan. Har bir bosqiçning öz tölov va topşiriş muddati bor: oddiy bosqiçdagilar 2026-11-11 gaça tölab, işni topşirişi kerak; uzaytirilgan bosqiç (2026-11-12 – 2027-01-27) uçun 2027-01-27 gaça",
    "fee_current_uz": "4 680 RMB (uzaytirilgan bosqiç, 2027-01-27 gaça)",
    "flags_uz": [
     "yuqori badal (3 680–4 680 RMB)"
    ],
-   "verified_uz": "tekşirilgan",
-   "remove_reason": "official site cannot be read today",
-   "remove_reason_uz": "rasmiy sayt oçilmaydi"
+   "verified_uz": "tekşirilgan"
   },
   {
    "id": "wa-awards-world-architecture-community",
@@ -3765,7 +3763,7 @@
     "muddat vaqt mintaqasi körsatilmagan"
    ],
    "verified_uz": "qisman tekşirilgan (taşkilotçi, planşet formati va muddat vaqt mintaqasi rasmiy sahifada körsatilmagan)",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-14",
    "updated": "2026-11-20",
    "status": "open"
@@ -3882,7 +3880,7 @@
    "summary_en": "Paid international design award run by IAA with an architecture category; suits architects wanting to publicise a recent built or concept project.",
    "summary_uz": "IAA tomonidan ötkaziladigan pullik xalqaro dizayn mukofoti, arxitektura nominatsiyasi bor; yaqindagi qurilgan yoki konseptual loyihasini tanitmoqçi bölgan arxitektorlar uçun mos.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-15",
    "updated": "2026-12-09",
@@ -4094,16 +4092,16 @@
     "Register by 12 Jan, submit by 22 Jan 2027 (UTC); teams up to 4, English only."
    ],
    "key_points_uz": [
-    "Şahar örmonidagi kam ta'sirli pavilon, boşpana yoki dam oliş joyi – joyni iştirokçi tanlaydi.",
+    "Şahar örmonidagi kam ta'sirli pavilyon, boşpana yoki dam oliş joyi – joyni iştirokçi tanlaydi.",
     "Badal hozir keçki 58 $ (2026-yil 7-dekabr – 2027-yil 12-yanvar); 56 $ bosqiçi 6-dekabrda tugadi.",
     "Pul mukofoti kafolatlanmagan – iştirokçilar soniga boğliq.",
     "Röyxat 2027-yil 12-yanvargaça, topşiriş 22-yanvargaça (UTC); jamoa 4 kişigaça, faqat ingliz tilida."
    ],
    "summary_en": "Low-cost Archiol ideas competition for a sustainable pavilion or shelter in an urban forest on a site of the entrant's choice; prizes depend on participation.",
-   "summary_uz": "Iştirokçi tanlagan şahar örmonida barqaror pavilon yoki boşpana loyihalaş böyiça arzon Archiol ğoyalar tanlovi; mukofotlar iştirokçilar soniga boğliq.",
+   "summary_uz": "Iştirokçi tanlagan şahar örmonida barqaror pavilyon yoki boşpana loyihalaş böyiça arzon Archiol ğoyalar tanlovi; mukofotlar iştirokçilar soniga boğliq.",
    "check_date": "2026-12-14",
    "added": "2026-10-16",
-   "updated": "2026-12-07",
+   "updated": "2026-12-15",
    "status": "open",
    "registration_deadline_at": "2027-01-12T23:59:00Z",
    "submission_deadline_at": "2027-01-22T23:59:00Z",
@@ -4487,7 +4485,7 @@
    "summary_en": "Montenegro's ministry seeks an urban and architectural concept turning a large stretch of Budva's seafront into one coherent public space linking beach, promenade and port.",
    "summary_uz": "Çernogoriya vazirligi Budva sohilining katta qismini plyaj, sayilgoh va portni birlaştiruvçi yaxlit jamoat makoniga aylantiradigan şaharsozlik va arxitektura konsepsiyasini izlamoqda.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-21",
    "updated": "2026-11-27",
    "status": "open",
@@ -4575,7 +4573,7 @@
    "popularity": 2,
    "deadline_tz": "Europe/London",
    "deadline_time_exact": false,
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-22",
    "updated": "2026-11-30",
    "status": "open",
@@ -4815,7 +4813,7 @@
    "summary_en": "IAA's annual international design award with a large architecture discipline that includes urban design and public-space categories. Paid entry, recognition-only prizes.",
    "summary_uz": "IAA tomonidan har yili ötkaziladigan xalqaro dizayn mukofoti; arxitektura yönalişida şaharsozlik va jamoat makonlari toifalari ham bor. Iştirok pullik, mukofotlar faqat e'tirof körinişida.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-23",
    "updated": "2026-11-20",
    "status": "open",
@@ -5004,7 +5002,7 @@
    "verified": "verified",
    "check_date": "2026-12-14",
    "added": "2026-10-23",
-   "updated": "2026-12-04",
+   "updated": "2026-12-15",
    "status": "open",
    "registration_deadline_at": "2027-02-04T23:59:00Z",
    "submission_deadline_at": "2027-02-14T23:59:00Z",
@@ -5019,7 +5017,7 @@
    "team_uz": "Butun dunyodagi arxitektorlar, dizaynerlar va talabalar; yakka yoki 4 kişigaça jamoa; yoş va fuqarolik çeklovi körsatilmagan",
    "deliverables_uz": "Topşiriq PDF'iga muvofiq raqamlangan planşetlar; fayl iştirokçi kodi bilan nomlanadi",
    "language_uz": "Ingliz tili",
-   "fee_text_uz": "1-bosqiç 10 $ (2026-yil 3-oktyabr – 2-noyabr); 2-bosqiç 15 $ (3–17-noyabr); 3-bosqiç 19 $ (18-noyabr – 2-dekabr); 4-bosqiç 24 $ (3–17-dekabr); 5-bosqiç 28 $ (2026-yil 18-dekabr – 2027-yil 2-yanvar); 6-bosqiç 32 $ (2027-yil 3–17-yanvar); keçki 37 $; talabalar va guruhlar uçun çegirma",
+   "fee_text_uz": "1-bosqiç 10 $ (2026-yil 3-oktabr – 2-noyabr); 2-bosqiç 15 $ (3–17-noyabr); 3-bosqiç 19 $ (18-noyabr – 2-dekabr); 4-bosqiç 24 $ (3–17-dekabr); 5-bosqiç 28 $ (2026-yil 18-dekabr – 2027-yil 2-yanvar); 6-bosqiç 32 $ (2027-yil 3–17-yanvar); keçki 37 $; talabalar va guruhlar uçun çegirma",
    "deadline_note_uz": "Barça muddatlar 23:59 UTC; 19 $ lik bosqiç 2026-12-02 da tugadi, 24 $ lik bosqiç 2026-12-17 gaça",
    "fee_current_uz": "24 $ (4-standart bosqiç, 2026-yil 3–17-dekabr; keyin 28 $)",
    "verified_uz": "tekşirilgan",
@@ -5066,7 +5064,7 @@
    "summary_en": "Ideas competition to turn the ruined convent church of Santa Maria di Cartignano (Abruzzo, Italy) into a live-performance venue. €5,000 prize pool.",
    "summary_uz": "Italiyaning Abruzzo mintaqasidagi Santa Maria di Cartignano monastirining vayron bölgan çerkovini jonli çiqişlar makoniga aylantiriş böyiça ğoyalar tanlovi. Mukofot fondi 5 000 €.",
    "verified": "partially verified: rules PDF (eligibility, language, results date) could not be read",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-23",
    "updated": "2026-11-15",
    "status": "open",
@@ -5329,7 +5327,7 @@
    "summary_en": "Ideas competition for a contemporary tea house in Cappadocia's Red Valley that respects the volcanic landscape. One $9,000 first prize.",
    "summary_uz": "Kapadokiyaning Qizil vodiysida vulqon landşaftini hurmat qiladigan zamonaviy çoyxona uçun ğoyalar tanlovi. Bitta birinçi mukofot 9 000 $.",
    "verified": "partially verified: rules PDF (team, deliverables, deadline time) could not be read; registration end date inconsistent",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-24",
    "updated": "2026-11-26",
    "status": "open",
@@ -5398,7 +5396,7 @@
    "summary_en": "Free, single-stage international competition run by UNESCO for a protective shelter over the archaeological excavations of Tell es-Sultan (Ancient Jericho), with a design-and-supervision contract for the winner.",
    "summary_uz": "UNESCO tomonidan Tell as-Sulton (Qadimgi Ierixon) arxeologik qazilmalari ustidan himoya yopmasini loyihalaş uçun ötkaziladigan bepul, bir bosqiçli xalqaro tanlov; ğolib bilan loyihalaş va nazorat şartnomasi tuziladi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-25",
    "updated": "2026-11-15",
    "status": "open",
@@ -5536,7 +5534,7 @@
    "summary_en": "Free annual USD 20,000 grant from the Architectural League of New York for a research or design project that creates, improves or preserves inclusive public space, centred on New York City.",
    "summary_uz": "Nyu-York Arxitektura ligasining har yillik bepul 20 000 USD granti: Nyu-Yorkdagi inklyuziv jamoat makonini yaratiş, yaxşilaş yoki saqlaşga qaratilgan tadqiqot yoki loyiha uçun.",
    "verified": "partially verified: announcement date not given",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-10-25",
    "updated": "2026-11-07",
    "status": "open",
@@ -6367,7 +6365,7 @@
    "summary_en": "Terraviva ideas competition for a two-phase contemporary family house on a plot in Funes, Argentina, open to all with modest fees and a US$8,000 prize pool.",
    "summary_uz": "Terraviva'ning Argentina, Funes şahriçasidagi uçastkada ikki bosqiçda quriladigan zamonaviy oilaviy uy uçun ğoyalar tanlovi; hamma uçun oçiq, badal kam, mukofot fondi 8 000 AQŞ dollari.",
    "verified": "partially verified: deadline time given as 'CET' during summer time; submission language not stated",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-30",
    "updated": "2026-11-10",
@@ -6436,7 +6434,7 @@
    "summary_en": "Buildner's long-running MICROHOME ideas competition for a 25 m² off-grid modular home for two, open to all with a single A2 board and winners entering the 50,000 € Buildner Medal.",
    "summary_uz": "Buildner'ning ikki kişilik 25 m² li avtonom modulli uy uçun an'anaviy MICROHOME ğoyalar tanlovi; hamma uçun oçiq, bitta A2 planşet topşiriladi, ğoliblar 50 000 € lik Buildner Medal'ga taklif qilinadi.",
    "verified": "partially verified: fee notation '45 € × 3' not explained (likely 3 instalments); registration closing time not stated",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-30",
    "updated": "2026-11-17",
@@ -6474,13 +6472,13 @@
    "kind": "award",
    "flags": [
     "Brand award: the project must be built with KERAMA MARAZZI materials (no minimum share stated)",
-    "Eligibility of foreign entrants and projects outside Russia not stated on the official page - the registration form lists Russian cities; confirm with konkurs@kerama-marazzi.ru",
+    "The official page calls the contest 'international' but gives no country rules for foreign entrants or projects outside Russia - the registration form lists Russian cities; confirm with konkurs@kerama-marazzi.ru",
     "Full conditions PDF could not be read - check it before entering",
     "Prizes are stated before 35% personal income tax (NDFL)"
    ],
    "flags_uz": [
     "Brend mukofoti: loyiha KERAMA MARAZZI materiallari bilan qurilgan bölişi şart (minimal uluş körsatilmagan)",
-    "Xorijlik iştirokçilar va Rossiyadan taşqaridagi loyihalar qabul qilinişi rasmiy sahifada aytilmagan - röyxat şaklida Rossiya şaharlari berilgan; konkurs@kerama-marazzi.ru orqali aniqlang",
+    "Rasmiy sahifada tanlov 'xalqarö deb atalgan, lekin xorijlik iştirokçilar va Rossiyadan taşqaridagi loyihalar uçun davlat şartlari yozilmagan - röyxat şaklida Rossiya şaharlari berilgan; konkurs@kerama-marazzi.ru orqali aniqlang",
     "Töliq şartlar (PDF) öqilmadi - qatnaşişdan oldin uni tekşiring",
     "Mukofotlar 35% daromad soliği (NDFL) uşlab qolinişidan oldingi summada körsatilgan"
    ],
@@ -6521,10 +6519,10 @@
    "summary_uz": "Rossiyalik plitka işlab çiqaruvçi KERAMA MARAZZI'ning öz materiallari bilan qurilgan interyer, mehmondöstlik, infratuzilma va san'at obyektlari uçun tekin mukofotining öninçi mavsumi; mukofot jamğarmasi 6,55 mln ₽, fotosuratlar 2027-yil 11-yanvargaça.",
    "verified": "verified",
    "verified_uz": "tekşirilgan",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-10-31",
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2027-01-11T20:59:00Z",
    "submission_deadline_at": "2027-01-11T20:59:00Z",
    "deadline_tz": "Europe/Moscow",
@@ -7099,12 +7097,12 @@
     "Mukofot fondi taxminan 8 000 va körgazma; mukofot valyutasi (EUR/USD) izohini tekşiring."
    ],
    "summary_en": "Terraviva ideas competition to reimagine part of a historic courtyard complex in Calcinate (Bergamo, Italy) as a contemporary family home, open to all with tiered fees from 89 €.",
-   "summary_uz": "Terraviva'ning Italiyaning Kalçinate (Bergamo) şahridagi tarixiy hovli majmuasi qismini zamonaviy oilaviy uy sifatida qayta tasavvur qiliş böyiça ğoyalar tanlovi; hamma uçun oçiq, tölov 89 € dan boşlanadi.",
+   "summary_uz": "Terraviva'ning Italiyaning Calcinate (Bergamo) şahridagi tarixiy hovli majmuasi qismini zamonaviy oilaviy uy sifatida qayta tasavvur qiliş böyiça ğoyalar tanlovi; hamma uçun oçiq, tölov 89 € dan boşlanadi.",
    "verified": "partially verified: submission language not stated and prize currency footnote (EUR vs USD) is inconsistent",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-04",
-   "updated": "2026-11-27",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2027-05-07T13:00:00Z",
    "submission_deadline_at": "2027-05-07T13:00:00Z",
    "deadline_tz": "Europe/Rome",
@@ -7170,7 +7168,7 @@
    "summary_en": "Paid annual design prize run from Korea with a Space/Architecture category for completed or designed works; recognition-only awards with an extra fee for finalists.",
    "summary_uz": "Koreyada ötkaziladigan pullik yillik dizayn mukofoti; Space/Architecture toifasida loyihalar qabul qilinadi, mukofotlar faqat e'tirof şaklida, finalçilardan qöşimça badal olinadi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-05",
    "updated": "2026-12-09",
@@ -7206,7 +7204,7 @@
    "is_free": false,
    "kind": "award",
    "flags": [
-    "high entry fee (from 219 $ per entry)",
+    "high entry fee (now 229 $ per entry)",
     "no cash prize",
     "deadline time zone not stated",
     "same organizer as London/French/MUSE/NYX Design Awards",
@@ -7244,7 +7242,7 @@
    "check_date": "2026-12-14",
    "status": "open",
    "added": "2026-11-05",
-   "updated": "2026-12-01",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2027-03-11T14:59:00Z",
    "submission_deadline_at": "2027-03-11T14:59:00Z",
    "deadline_tz": "Asia/Tokyo",
@@ -7262,7 +7260,7 @@
    "deadline_note_uz": "Badal bosqiçlari: erta 2026-yil 30-oktabr – 30-noyabr; oddiy 1–30-dekabr; yakuniy 2026-yil 31-dekabr – 2027-yil 25-yanvar; yakuniy uzaytirilgan 26-yanvar – 11-mart 2027. Vaqt mintaqasi körsatilmagan – Tokio vaqti bilan 23:59 deb olindi. Natijalar 2027-yil 7-may.",
    "fee_current_uz": "229 $ (oddiy bosqiç, 2026-yil 1–30-dekabr; keyin 249 $)",
    "flags_uz": [
-    "yuqori badal (har bir ariza 219 $ dan)",
+    "yuqori badal (hozir har bir ariza 229 $)",
     "pul mukofoti yöq",
     "muddat vaqt mintaqasi körsatilmagan",
     "London/French/MUSE/NYX Design Awards bilan bir xil taşkilotçi",
@@ -7387,7 +7385,7 @@
    "summary_en": "Buildner's second Next House: USA ideas competition for a compact, replicable suburban family home prototype (~140 m²), open to all, with winners entering the 50,000 € Buildner Medal.",
    "summary_uz": "Buildner'ning ikkinçi Next House: USA ğoyalar tanlovi – ixçam, takrorlanadigan şahar atrofi oilaviy uyi prototipi (~140 m²); hamma uçun oçiq, ğoliblar 50 000 € lik Buildner Medal'ga taklif qilinadi.",
    "verified": "partially verified: fee notation '45 € × 3' not explained (likely 3 instalments); registration closing time and board format not stated on the page",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-06",
    "updated": "2026-11-06",
@@ -7459,7 +7457,7 @@
    "summary_en": "Buildner's second Pavilion Atlas ideas competition for a conceptual national pavilion of any country (Uzbekistan included), open to all, with winners entering the 50,000 € Buildner Medal.",
    "summary_uz": "Buildner'ning ikkinçi Pavilion Atlas ğoyalar tanlovi – istalgan davlat (jumladan Özbekiston) uçun konseptual milliy pavilyon; hamma uçun oçiq, ğoliblar 50 000 € lik Buildner Medal'ga taklif qilinadi.",
    "verified": "partially verified: fee notation '45 € × 3' not explained (likely 3 instalments); registration closing time and board format not stated on the page",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-06",
    "updated": "2026-11-17",
@@ -7533,7 +7531,7 @@
    "summary_en": "Buildner competition for a new or adapted fish smokehouse on a family farm by Lake Mývatn in northern Iceland, open to all; winners go to the 50,000 € Buildner Medal final, and the family is interested in building it.",
    "summary_uz": "Buildner tanlovi: Islandiya şimolidagi Mývatn köli böyidagi oilaviy fermada yangi yoki qayta işlangan baliq dudlaş binosi; hamma uçun oçiq, ğoliblar 50 000 € lik Buildner Medal finaliga çiqadi, oila uni quriş niyatida.",
    "verified": "partially verified: fee notation '45 € × 3' not explained; registration closing time and board format not stated on the page",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-07",
    "updated": "2026-11-20",
@@ -7644,8 +7642,8 @@
    "flags": [
     "Russian organizer; prizes in RUB – payment of fees/prizes from/to Uzbekistan may need checking",
     "deadline time zone not stated (23:59 Moscow assumed)",
-    "jury not yet announced",
-    "Nomination 2 source materials marked 'coming soon'",
+    "jury partly announced; more members to come",
+    "Nomination 2: site atlas, satellite map and photos available; urban-planning data still 'coming soon'",
     "online defence of finalists required (25 Mar–5 Apr 2027)",
     "not the same as the Leningrad Region 'A Look into the Future' (Kudrovo) contest"
    ],
@@ -7677,11 +7675,11 @@
    ],
    "summary_en": "International ideas competition by a Moscow institute with two nominations – a future apartment building and a landscape park in Tyumen – open to all countries with a symbolic fee.",
    "summary_uz": "Moskvadagi institut taşkil etgan xalqaro ğoyalar tanlovi: kelajak turar joy binosi va Tyumendagi landşaft park; barça davlatlar uçun oçiq, badal ramziy.",
-   "verified": "partially verified: deadline time zone not stated; jury not announced; Nomination 2 materials pending",
-   "check_date": "2026-12-14",
+   "verified": "partially verified: deadline time zone not stated; jury partly announced; some Nomination 2 materials pending",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-07",
-   "updated": "2026-11-10",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2027-01-15T20:59:00Z",
    "submission_deadline_at": "2027-01-15T20:59:00Z",
    "deadline_tz": "Europe/Moscow",
@@ -7701,12 +7699,12 @@
    "flags_uz": [
     "taşkilotçi Rossiyada; mukofotlar rublda – Özbekistondan tölov va mukofot olişni aniqlaş kerak",
     "muddat vaqt mintaqasi körsatilmagan (Moskva vaqti 23:59 deb olindi)",
-    "hakamlar hali e'lon qilinmagan",
-    "2-nominatsiya boşlanğiç materiallari 'tez orada' deb belgilangan",
+    "hakamlar qisman e'lon qilingan; yana a'zolar qöşiladi",
+    "2-nominatsiya: hudud atlasi, sun'iy yöldoş xaritasi va fotosuratlar bor; şaharsozlik ma'lumotlari hali 'tez orada' deb belgilangan",
     "finalçilar onlayn himoya qilişi şart (2027-yil 25-mart–5-aprel)",
     "Leningrad viloyatidagi 'A Look into the Future' (Kudrovo) tanlovi bilan adaştirmang"
    ],
-   "verified_uz": "qisman tekşirilgan (muddat vaqt mintaqasi körsatilmagan; hakamlar e'lon qilinmagan; 2-nominatsiya materiallari kutilmoqda)"
+   "verified_uz": "qisman tekşirilgan (muddat vaqt mintaqasi körsatilmagan; hakamlar qisman e'lon qilingan; 2-nominatsiyaning ayrim materiallari kutilmoqda)"
   },
   {
    "id": "archibriefer-neighborhood-learning-space-tokyo",
@@ -7855,7 +7853,7 @@
    "kind": "award",
    "flags": [
     "No cash prize (badge, certificate, publicity)",
-    "Submissions open only from 15 Nov 2026",
+    "Submissions open since 15 Nov 2026",
     "Deadline time/time zone not stated (assumed 23:59 Los Angeles)",
     "Fee for period between early-bird tiers and for Emerging track discounts not clearly stated",
     "Despite the name, open worldwide"
@@ -7864,7 +7862,7 @@
    "registration_deadline": "2027-05-07",
    "submission_deadline": "2027-05-07",
    "results_date": "2027-06",
-   "deadline_note": "Submissions open 15 Nov 2026. Early-bird (−20%) until 15 Dec 2026, extended early-bird (−15%) until 15 Feb 2027, final deadline 7 May 2027. Winners announced June 2027. No time stated.",
+   "deadline_note": "Submissions opened 15 Nov 2026. Early-bird (−20%) until 15 Dec 2026, extended early-bird (−15%) until 15 Feb 2027, final deadline 7 May 2027. Winners announced June 2027. No time stated.",
    "fee_text": "Professional €400 per entry (−20% until 2026-12-15 ≈ €320; −15% until 2027-02-15 ≈ €340; €400 until 2027-05-07). Emerging/Student €200 per entry. Each additional category for the same project −50%. Lifetime Achievement by nomination, free.",
    "fee_current": "€320 per professional entry (early-bird −20%, from 15 Nov to 15 Dec 2026)",
    "prize_text": "No cash prize: winners get a winner badge and certificate, a place in the online Winners Exhibition and Winners Book, and an invitation to the Winners Ceremony; top winners named in the press release, all winners announced to 100,000+ newsletter subscribers",
@@ -7889,20 +7887,20 @@
    "summary_en": "Inaugural edition of a recognition award for architecture, urban design and interiors run by Farmani Group, open to professionals worldwide with a separate Emerging track. Built work from the last five years plus a speculative/unbuilt subcategory; badge, certificate and publicity rather than cash.",
    "summary_uz": "Farmani Group tomonidan ilk bor ötkazilayotgan arxitektura, şaharsozlik dizayni va interyer böyiça e'tirof mukofoti; butun dunyo professionallari uçun oçiq, yoş mutaxassislar uçun alohida Emerging yönaliş bor. Sönggi 5 yilda qurilgan loyihalar va konseptual/qurilmagan kiçik nominatsiya; pul emas, belgi, sertifikat va reklama beriladi.",
    "verified": "partially verified: deadline time zone not stated; fee between early-bird tiers and Emerging discount unclear",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-10",
-   "updated": "2026-11-29",
+   "updated": "2026-12-15",
    "status": "open",
    "prize_text_uz": "Pul mukofoti yöq: ğoliblarga ğolib belgisi va sertifikat, onlayn Winners Exhibition körgazmasi va Winners Book kitobidan joy hamda Winners Ceremony marosimiga taklif beriladi; eng yaxşi ğoliblar press-relizda tilga olinadi, barça ğoliblar 100 000 dan ortiq obunaçiga ega axborotnomada e'lon qilinadi",
    "team_uz": "Professional yönaliş: dunyo böyiça arxitektorlar, studiyalar, şaharsozlar va landşaft arxitektorlari; Emerging yönaliş: talabalar, yaqinda bitirganlar va amaliyotining dastlabki 5 yilidagi arxitektorlar; sönggi 5 yilda tugallangan loyihalar hamda Unbuilt/Speculative kiçik nominatsiyasi; anonim emas",
    "deliverables_uz": "Onlayn ariza: 6–10 ta tasvir (uzun tomoni kamida 2000 px), 600 sözgaça loyiha tavsifi, nomi, joylaşuvi, tugallangan yili, jamoa; ixtiyoriy PDF",
    "language_uz": "Ingliz tili (sayt va ariza inglizça; aniq körsatilmagan)",
    "fee_text_uz": "Professional: har bir ariza 400 € (2026-12-15 gaça −20% ≈ 320 €; 2027-02-15 gaça −15% ≈ 340 €; 2027-05-07 gaça 400 €). Emerging/talaba: har bir ariza 200 €. Xuddi şu loyiha qöşimça nominatsiyada −50%. Lifetime Achievement — nominatsiya orqali, tekin.",
-   "deadline_note_uz": "Qabul 2026-yil 15-noyabrda oçiladi. Erta narx (−20%) 2026-yil 15-dekabrgaça, uzaytirilgan erta narx (−15%) 2027-yil 15-fevralgaça, yakuniy muddat 2027-yil 7-may. Ğoliblar 2027-yil iyunida e'lon qilinadi. Vaqt körsatilmagan.",
+   "deadline_note_uz": "Qabul 2026-yil 15-noyabrda oçilgan. Erta narx (−20%) 2026-yil 15-dekabrgaça, uzaytirilgan erta narx (−15%) 2027-yil 15-fevralgaça, yakuniy muddat 2027-yil 7-may. Ğoliblar 2027-yil iyunida e'lon qilinadi. Vaqt körsatilmagan.",
    "fee_current_uz": "Professional ariza uçun 320 € (erta narx −20%, 2026-yil 15-noyabrdan 15-dekabrgaça)",
    "flags_uz": [
     "Pul mukofoti yöq (belgi, sertifikat, reklama)",
-    "Qabul faqat 2026-yil 15-noyabrdan oçiladi",
+    "Qabul 2026-yil 15-noyabrdan beri oçiq",
     "Muddat vaqti/vaqt mintaqasi körsatilmagan (Los-Anjeles böyiça 23:59 deb olindi)",
     "Erta narx bosqiçlari orasidagi va Emerging uçun çegirma badali aniq körsatilmagan",
     "Nomi «Yevropa» bölsa ham, butun dunyo uçun oçiq"
@@ -7960,7 +7958,7 @@
    "summary_en": "Ideas competition for a future-ready electric air-taxi (eVTOL) terminal reusing a waterfront pier heliport in the New York area, developed with BETA Technologies. Open worldwide to students and young architects up to 40, with a $10,000 prize fund.",
    "summary_uz": "Nyu-York hududidagi sohil pirsidagi vertolyot maydonçasini qayta foydalanib, kelajakdagi elektr havo taksilari (eVTOL) terminalini loyihalaş böyiça ğoyalar tanlovi; BETA Technologies bilan hamkorlikda. Dunyo böyiça talabalar va 40 yoşgaça yoş arxitektorlar uçun oçiq, mukofot fondi 10 000 $.",
    "verified": "partially verified: submission time zone conflicts (ET vs PT) and site name inconsistent on official page; registration deadline time not stated",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-10",
    "updated": "2026-12-14",
    "status": "open",
@@ -8029,7 +8027,7 @@
    "summary_en": "Ideas competition for an accessible aerial 'Fly Line' with stations and a new public space in a small Italian mountain village. €12,000 pool backed by the municipality.",
    "summary_uz": "Kiçik italyan toğ qişloğida stansiyalari bilan qulay havo yöli ('Fly Line') va yangi jamoat makoni uçun ğoyalar tanlovi. Munitsipalitet qöllab-quvvatlagan 12 000 € mukofot fondi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-13",
    "updated": "2026-12-09",
@@ -8094,7 +8092,7 @@
    "summary_en": "RIBA's international awards programme for completed buildings outside the UK, now judged across four regions; regional winners feed the International Awards for Excellence and the RIBA International Prize.",
    "summary_uz": "RIBAning Buyuk Britaniyadan taşqaridagi qurilgan binolar uçun xalqaro mukofot dasturi; endi tört mintaqa böyiça baholanadi, mintaqaviy ğoliblar International Awards for Excellence va RIBA International Prize uçun körib çiqiladi.",
    "verified": "partially verified: dates, fees and eligibility read on riba.org; region assignment for Central Asia not stated",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-14",
    "updated": "2026-12-14",
@@ -8194,7 +8192,7 @@
    "is_free": true,
    "kind": "ideas",
    "flags": [
-    "Brief marked 'draft for review'; jury not yet announced",
+    "Brief marked 'draft for review'; jury still being formed (3 members named)",
     "Politically sensitive theme (Iran protest victims)",
     "Open to all incl. students; no country restrictions stated"
    ],
@@ -8214,23 +8212,23 @@
     "Free entry; register by 22 Dec 2026, submit by 9 Jan 2027.",
     "Two categories: memorial architecture and sculpture/visual art, each with €2,000 / €1,500 / €1,000 prizes.",
     "Small memorial within a 5×5 m plan, 6 m high; site free (five Iranian cities suggested).",
-    "Open to everyone, teams up to 5, no licence; brief still marked draft, jury TBA.",
+    "Open to everyone, teams up to 5, no licence; brief marked draft; jury so far: Gisue Hariri, Forough Kanaani, Apameh Schönauer, more to come.",
     "Selected works exhibited in several European cities and in a catalogue."
    ],
    "key_points_uz": [
     "Iştirok tekin; röyxatdan ötiş 2026-yil 22-dekabrgaça, topşiriş 2027-yil 9-yanvargaça.",
     "Ikki toifa: memorial arxitektura va haykaltaroşlik/tasviriy san'at; har birida 2 000 € / 1 500 € / 1 000 € mukofot.",
     "5×5 m maydon va 6 m balandlik doirasidagi kiçik memorial; joy erkin tanlanadi (Eronning beş şahri tavsiya qilingan).",
-    "Hamma uçun oçiq, jamoada 5 kişigaça, litsenziya şart emas; topşiriq hali qoralama, hakamlar e'lon qilinmagan.",
+    "Hamma uçun oçiq, jamoada 5 kişigaça, litsenziya şart emas; topşiriq qoralama deb belgilangan; hozirça hakamlar: Gisue Hariri, Forough Kanaani, Apameh Schönauer, yana qöşiladi.",
     "Tanlangan işlar bir neçta Yevropa şaharlarida körgazmaga qöyiladi va katalogga kiritiladi."
    ],
    "summary_en": "Free international ideas competition for a small memorial (or art work) honouring people killed in Iran's January 2026 protests, run by a Düsseldorf-based architects' initiative.",
    "summary_uz": "Eronda 2026-yil yanvar noroziliklarida halok bölganlar xotirasiga kiçik memorial (yoki san'at asari) uçun Düsseldorfdagi arxitektorlar taşabbusi tomonidan ötkaziladigan tekin xalqaro ğoyalar tanlovi.",
-   "verified": "partially verified: official site and brief read, but the brief is marked 'draft for review', deadlines have no time zone and the jury is not yet named",
-   "check_date": "2026-12-14",
+   "verified": "partially verified: official site and brief read, but the brief is marked 'draft for review', deadlines have no time zone and the jury is only partly named",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-15",
-   "updated": "2026-11-15",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2026-12-22T22:59:00Z",
    "submission_deadline_at": "2027-01-09T22:59:00Z",
    "deadline_tz": "Europe/Berlin",
@@ -8247,9 +8245,9 @@
    "fee_text_uz": "Tekin – iştirok badali yöq.",
    "deadline_note_uz": "Ikkala muddat uçun vaqt va vaqt mintaqasi körsatilmagan (Düsseldorf vaqti bilan 23:59 deb olindi). Onlayn röyxatdan ötib kod olinadi, söng şu kod bilan bitta PDF yuklanadi. Savollarni istalgan vaqtda elektron poçta orqali yuboriş mumkin.",
    "fee_current_uz": "Tekin",
-   "verified_uz": "qisman tekşirilgan (rasmiy sayt va topşiriq öqildi, lekin topşiriq 'qoralama' deb belgilangan, muddatlarda vaqt mintaqasi yöq va hakamlar hali e'lon qilinmagan)",
+   "verified_uz": "qisman tekşirilgan (rasmiy sayt va topşiriq öqildi, lekin topşiriq 'qoralama' deb belgilangan, muddatlarda vaqt mintaqasi yöq va hakamlar faqat qisman e'lon qilingan)",
    "flags_uz": [
-    "Topşiriq 'qoralama' deb belgilangan; hakamlar hali e'lon qilinmagan",
+    "Topşiriq 'qoralama' deb belgilangan; hakamlar tarkibi hali şakllanmoqda (3 a'zo e'lon qilingan)",
     "Siyosiy jihatdan nozik mavzu (Erondagi namoyiş qurbonlari)",
     "Hamma uçun oçiq, talabalar ham; davlat çeklovlari körsatilmagan"
    ]
@@ -8645,7 +8643,7 @@
     "faqat ingliz tilida"
    ],
    "verified_uz": "tekşirilgan",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-19",
    "updated": "2026-11-26",
    "status": "open",
@@ -8983,7 +8981,7 @@
    "deadline_time_exact": true,
    "registration_deadline_at": "2027-01-18T11:00:00Z",
    "submission_deadline_at": "2027-01-18T11:00:00Z",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-20",
    "updated": "2026-11-27",
    "status": "open"
@@ -9051,7 +9049,7 @@
    "deadline_time_exact": true,
    "registration_deadline_at": "2026-12-18T11:00:00Z",
    "submission_deadline_at": "2026-12-18T11:00:00Z",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-20",
    "updated": "2026-11-21",
    "status": "open"
@@ -9115,7 +9113,7 @@
    "deadline_time_exact": false,
    "registration_deadline_at": "2027-05-21T21:59:00Z",
    "submission_deadline_at": "2027-05-21T21:59:00Z",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-20",
    "updated": "2026-11-27",
    "status": "open"
@@ -9215,13 +9213,13 @@
    "language": "English",
    "key_points_en": [
     "Property-focused award with Architecture, Landscape and Conceptual categories.",
-    "Early Bird $219 + $30 admin until 9 Dec 2026; final deadline 17 Mar 2027.",
+    "Early Bird ended 9 Dec 2026; now $229 + $30 admin fee (Regular, until 20 Jan 2027); final deadline 17 Mar 2027.",
     "Built and conceptual work since 1 Jan 2023 accepted.",
     "Recognition only (medals, certificates, statuette for category winners); results 14 May 2027."
    ],
    "key_points_uz": [
     "Köçmas mulk yönalişidagi mukofot: Arxitektura, Landşaft va Konseptual dizayn nominatsiyalari bor.",
-    "Erta bosqiç 219 $ + 30 $ ma'muriy yiğim 2026-yil 9-dekabrgaça; yakuniy muddat 2027-yil 17-mart.",
+    "Erta bosqiç 2026-yil 9-dekabrda tugadi; hozir 229 $ + 30 $ ma'muriy yiğim (oddiy bosqiç, 2027-yil 20-yanvargaça); yakuniy muddat 2027-yil 17-mart.",
     "2023-yil 1-yanvardan keyin yaratilgan qurilgan va konseptual loyihalar qabul qilinadi.",
     "Faqat e'tirof (medallar, sertifikatlar, nominatsiya ğoliblariga statuetka); natijalar 2027-yil 14-mayda."
    ],
@@ -9253,7 +9251,7 @@
    "submission_deadline_at": "2027-03-18T03:59:00Z",
    "check_date": "2026-12-14",
    "added": "2026-11-21",
-   "updated": "2026-12-12",
+   "updated": "2026-12-15",
    "status": "open"
   },
   {
@@ -9319,7 +9317,7 @@
    "deadline_time_exact": false,
    "registration_deadline_at": "2026-12-20T22:59:00Z",
    "submission_deadline_at": "2026-12-20T22:59:00Z",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-21",
    "updated": "2026-11-27",
    "status": "open"
@@ -9387,7 +9385,7 @@
    "deadline_time_exact": false,
    "registration_deadline_at": "2027-02-14T22:59:00Z",
    "submission_deadline_at": "2027-02-17T22:59:00Z",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-26",
    "updated": "2026-11-26",
    "status": "open"
@@ -9455,7 +9453,7 @@
    "deadline_time_exact": true,
    "registration_deadline_at": "2027-05-20T13:00:00Z",
    "submission_deadline_at": "2027-05-20T13:00:00Z",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-11-26",
    "updated": "2026-12-12",
    "status": "open"
@@ -9500,7 +9498,7 @@
    "summary_en": "Buildner ideas competition for a small working olive mill and retreat pavilion in a Tuscan olive grove; winners go on to the €50,000 Buildner Medal final.",
    "summary_uz": "Toskanadagi zaytunzorda kiçik işlaydigan zaytun tegirmoni va dam oliş pavilyoni uçun Buildner ğoyalar tanlovi; ğoliblar 50 000 € lik Buildner Medal finaliga çiqadi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-27",
    "updated": "2026-11-28",
@@ -9707,7 +9705,7 @@
    "check_date": "2026-12-14",
    "status": "open",
    "added": "2026-11-28",
-   "updated": "2026-11-28",
+   "updated": "2026-12-15",
    "registration_deadline_at": "2027-06-02T03:59:00Z",
    "submission_deadline_at": "2027-06-02T03:59:00Z",
    "deadline_tz": "America/New_York",
@@ -9723,7 +9721,7 @@
    "language_uz": "Ingliz tili",
    "fee_text_uz": "Tanlov sahifasida ham, nizomda ham iştirok tölovi körsatilmagan.",
    "deadline_note_uz": "Topşiriş 2027-yil 1-fevralda oçiladi; muddat 2027-yil 1-iyun (vaqt/mintaqa körsatilmagan; AQŞ Şarqiy vaqti bilan 23:59 deb olingan). Yangiliklar uçun ixtiyoriy röyxat hozir oçiq. Hakamlar 2027-yil avgust–sentyabr; ğoliblar 2027-yil noyabrda Londondagi Global Wellness Summit'da e'lon qilinadi.",
-   "fee_current_uz": "Tekin",
+   "fee_current_uz": "Tekin (badal körsatilmagan)",
    "verified_uz": "qisman tekşirilgan (muddat vaqt mintaqasi va tölov körsatilmagan; 2-3-örin mukofotlari noma'lum)",
    "flags_uz": [
     "jamoada kamida 3 nafar: dizayner, salomatlik mutaxassisi va mahalla vakili bölişi şart",
@@ -9774,7 +9772,7 @@
    "summary_en": "An international prize for short AI-made films about architecture, combining an ideas brief for Artà's main square in Mallorca with a track for films of real projects.",
    "summary_uz": "Arxitektura haqidagi qisqa SI-filmlar uçun xalqaro mukofot: Mallorkadagi Artà maydoni uçun ğoyalar topşiriği va real loyihalar filmlari yönalişi.",
    "verified": "partially verified: deadline times/time zone not stated; organizer legal entity not named",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-28",
    "updated": "2026-12-09",
@@ -9983,7 +9981,7 @@
    "summary_en": "Developer-run open competition for a landscaping concept of a small embankment with water access, recreation and cycling in Sverdlovsk settlement near St Petersburg.",
    "summary_uz": "Sankt-Peterburg yaqinidagi Sverdlovsk şaharçasida suvga çiqiş, dam oliş va velo yöllari bilan kiçik sohilni obodonlaştiriş konsepsiyasi uçun developer ötkazayotgan oçiq tanlov.",
    "verified": "partially verified: only published announcement (archi.ru with press release) available, no rules document; foreign eligibility and results date unconfirmed",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-11-29",
    "updated": "2026-11-29",
@@ -10390,7 +10388,7 @@
     "2027-01-05 da oçiladi, 2027-04-12 da yopiladi"
    ],
    "summary_en": "LAGI's 2027 edition asks for a land-art piece that shades Salt Lake City's civic plaza while producing renewable energy, with three funded finalists and a built outcome. Free and open to all, it suits landscape and public-space designers working at the art–infrastructure interface.",
-   "summary_uz": "LAGI ning 2027 yilgi tanlovi Salt Leyk Siti markaziy maydonini soyalaydigan va qayta tiklanadigan energiya beradigan landşaft-san'at obyektini izlaydi; uç finalçi moliyalaştiriladi va ğolib loyiha quriladi. Tekin va hammaga oçiq bölgani uçun landşaft va jamoat joylari dizaynerlariga mos.",
+   "summary_uz": "LAGI ning 2027-yilgi tanlovi Salt Leyk Siti markaziy maydonini soyalaydigan va qayta tiklanadigan energiya beradigan landşaft-san'at obyektini izlaydi; uç finalçi moliyalaştiriladi va ğolib loyiha quriladi. Tekin va hammaga oçiq bölgani uçun landşaft va jamoat joylari dizaynerlariga mos.",
    "verified": "partially verified: official page confirms site, free entry, open-to-all, 5 Jan–12 Apr 2027 dates and USD 150K stipends; closing time, team rules and deliverables await the Design Guidelines",
    "prize_text_uz": "Jami 150 000 $: 1-bosqiçning uç ğolib jamoasi 2-bosqiç uçun 50 000 $ dan stipendiya oladi; amalga oşiriş uçun bitta loyiha tanlanadi",
    "team_uz": "Hammaga oçiq; yakka yoki jamoa bölib (jamoa qoidalari Design Guidelines hujjatida beriladi)",
@@ -10416,7 +10414,7 @@
    "deadline_time_exact": false,
    "check_date": "2026-12-14",
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-15",
    "status": "open"
   },
   {
@@ -10669,7 +10667,7 @@
    "summary_uz": "MUSE taşkilotçisining mehmondöstlik sohasidagi qurilgan arxitektura, interyer va landşaft loyihalari uçun pullik xalqaro mukofoti; butun dunyo arxitektorlari uçun oçiq.",
    "verified": "verified (official fee table confirms entry periods to 25 Feb 2027, fees and results date; time zone not stated)",
    "verified_uz": "tekşirilgan (rasmiy tölovlar jadvali 25-fevralgaça qabul davrlari, badallar va natija sanasini tasdiqlaydi; vaqt mintaqasi körsatilmagan)",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-12-07",
    "updated": "2026-12-09",
    "status": "open",
@@ -10748,7 +10746,7 @@
    ],
    "prize_text_uz": "Jami 155 000 MXN: 1-örin 90 000 MXN; 2-örin 40 000 MXN; 3-örin 25 000 MXN (har biriga medal va diplom); finalistlarga kitob töplami va diplom; rağbatlantiruvçi mukofotlar pulsiz.",
    "team_uz": "Arxitektura, landşaft, urbanistika va dizayn talabalari hamda mutaxassislari; yoş va fuqarolik çegarasi yöq; yakka yoki 3 kişigaça jamoa, rahbari arxitektor yoki arxitektura talabasi bölişi kerak.",
-   "deliverables_uz": "1-bosqiç: uçta vertikal A1 JPG plançet (≥150 dpi, har biri ≤15 MB, köpi bilan 300 söz) va A3 PDF atlas, bitta ZIP faylda elektron poçta orqali; 2-bosqiç (8 finalist): loyiha ustaxonasi va yakuniy taqdimot.",
+   "deliverables_uz": "1-bosqiç: uçta vertikal A1 JPG planşet (≥150 dpi, har biri ≤15 MB, köpi bilan 300 söz) va A3 PDF atlas, bitta ZIP faylda elektron poçta orqali; 2-bosqiç (8 finalist): loyiha ustaxonasi va yakuniy taqdimot.",
    "language_uz": "Ispan tili",
    "fee_text_uz": "Har bir jamoa uçun: 2027-yil 20-fevralgaça 1 800 MXN; 21-fevraldan 31-iyulgaça 2 400 MXN; 1-avgustdan 30-sentabrgaça 3 000 MXN. PayPal/bank komissiyasi iştirokçi hisobidan.",
    "deadline_note_uz": "Röyxatdan ötiş 2027-yil 30-sentabr, topşiriş 30-oktabr, ikkalasi ham Mexiko vaqti bilan (UTC-6) 23:59 da yopiladi. Hakamlar 2027-yil 16-fevralda e'lon qilinadi; 8 finalist 2027-yil noyabrida aniqlanib, 2-bosqiç ustaxonasi boşlanadi.",
@@ -10761,7 +10759,7 @@
    ],
    "check_date": "2026-12-14",
    "added": "2026-12-09",
-   "updated": "2026-12-09",
+   "updated": "2026-12-15",
    "status": "open"
   },
   {
@@ -10889,7 +10887,7 @@
     "Topşiriladigan materiallar va jamoa qoidalari faqat nizom PDF faylida (öqilmagan)",
     "Sayt asosan ispan tilida; topşiriş tili tasdiqlanmagan"
    ],
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "added": "2026-12-09",
    "updated": "2026-12-12",
    "status": "open"
@@ -10929,11 +10927,11 @@
     "Saudiya Arabistonining AlUla hududidagi çöl pavilyoni uçun ğoyalar tanlovi.",
     "Butun dunyodagi mutaxassislar va talabalar uçun oçiq; jamoada 4 kişigaça.",
     "Arzon tölov: 2026-yil 31-dekabrgaça 25 USD, keyin 45 USD.",
-    "Bitta A1 plançet; topşiriş 2027-yil 31-yanvargaça.",
+    "Bitta A1 planşet; topşiriş 2027-yil 31-yanvargaça.",
     "Faqat e'tirof mukofotlari, pul mukofoti yöq."
    ],
    "summary_en": "Low-cost online ideas competition by ArchiCurate for a climate-responsive pavilion in the AlUla desert, judged on a single A1 board.",
-   "summary_uz": "ArchiCurate platformasining AlUla çölida iqlimga mos pavilyon uçun bitta A1 plançetda baholanadigan arzon onlayn ğoyalar tanlovi.",
+   "summary_uz": "ArchiCurate platformasining AlUla çölida iqlimga mos pavilyon uçun bitta A1 planşetda baholanadigan arzon onlayn ğoyalar tanlovi.",
    "verified": "verified",
    "registration_deadline_at": "2027-01-26T23:59:00Z",
    "submission_deadline_at": "2027-01-31T23:59:00Z",
@@ -10946,7 +10944,7 @@
    ],
    "prize_text_uz": "Pul mukofoti yöq: ğolibga intervyu-maqola va Certificate of Excellence; 4 ta sovrindorga loyiha haqida maqola; saralanganlar onlayn galereyada; barçaga iştirok sertifikati.",
    "team_uz": "Butun dunyodagi arxitektorlar, dizaynerlar, urbanistlar, landşaft dizaynerlari va talabalar; yakka yoki 4 kişigaça jamoa.",
-   "deliverables_uz": "Bitta gorizontal A1 plançet (PDF, 300 dpi, 20 MB gaça): konsepsiya matni, boş reja va qavat rejalari, qirqim/fasadlar, perspektivalar va iqlim diagrammalari.",
+   "deliverables_uz": "Bitta gorizontal A1 planşet (PDF, 300 dpi, 20 MB gaça): konsepsiya matni, boş reja va qavat rejalari, qirqim/fasadlar, perspektivalar va iqlim diagrammalari.",
    "language_uz": "Ingliz tili",
    "fee_text_uz": "Erta: 25 USD (2026-yil 31-dekabrgaça); standart: 45 USD (2027-yil 26-yanvargaça); talabalarga STUDENT kodi bilan 33% çegirma; 10% lik kupon ham taklif qilingan.",
    "deadline_note_uz": "Erta tölov 2026-yil 31-dekabrgaça; röyxatdan ötiş 26-yanvarda, topşiriş 2027-yil 31-yanvarda yopiladi. Vaqt zonasi körsatilmagan (UTC böyiça 23:59 deb olingan).",
@@ -10959,7 +10957,7 @@
    ],
    "check_date": "2026-12-14",
    "added": "2026-12-09",
-   "updated": "2026-12-11",
+   "updated": "2026-12-15",
    "status": "open"
   },
   {
@@ -11000,10 +10998,10 @@
    "summary_en": "Architectural Record's annual selection of ten promising young practices from around the world, judged on a portfolio of built and in-progress work.",
    "summary_uz": "Architectural Record jurnalining har yilgi tanlovi: butun dunyodan istiqbolli ön nafar yoş byuro qurilgan va qurilayotgan işlar portfoliosi asosida tanlanadi.",
    "verified": "verified",
-   "check_date": "2026-12-14",
+   "check_date": "2026-12-15",
    "status": "open",
    "added": "2026-12-11",
-   "updated": "2026-12-11",
+   "updated": "2026-12-15",
    "registration_deadline_at": null,
    "submission_deadline_at": "2027-01-05T04:59:00Z",
    "deadline_tz": "America/New_York",
@@ -11014,7 +11012,7 @@
     -74.01
    ],
    "prize_text_uz": "10 ta byuro tanlanadi; har biri bilan intervyu ötkazilib, Architectural Record jurnalida taqdim etiladi (pul mukofoti yöq).",
-   "team_uz": "Butun dunyodagi byurolar; qatiy yoş çegarasi yöq, lekin taxminan 10 yil va undan kam faoliyat yuritgan byurolarga ustunlik beriladi; arxitektor sifatida röyxatdan ötgan böliş şart emas; landşaft arxitektorlari ham qatnaşa oladi.",
+   "team_uz": "Butun dunyodagi byurolar; qat'iy yoş çegarasi yöq, lekin taxminan 10 yil va undan kam faoliyat yuritgan byurolarga ustunlik beriladi; arxitektor sifatida röyxatdan ötgan böliş şart emas; landşaft arxitektorlari ham qatnaşa oladi.",
    "deliverables_uz": "Onlayn ariza + gorizontal portfolio PDF (11×17 dyuym, 6–12 ta qurilgan/qurilayotgan loyiha, ≤10 MB) + asosçi(lar) CV PDF.",
    "language_uz": "Ingliz tili",
    "fee_text_uz": "Har bir ariza uçun 50 USD (karta orqali); foto litsenziyasi kirmaydi.",
@@ -11127,17 +11125,17 @@
    ],
    "key_points_uz": [
     "Uy mamlakatingizdan taşqaridagi safarlarga asoslangan tadqiqot loyihasi uçun Harvard GSD'ning 100 000 USD grant mukofoti.",
-    "Ariza bepul; 2012-yil fevralidan keyin akkreditatsiyalangan arxitektura diplomini olgan şaxslar uçun.",
+    "Ariza bepul; 2012-yil fevralida yoki undan keyin akkreditatsiyalangan arxitektura diplomini olgan şaxslar uçun.",
     "CV, 10 ta tasvirli portfolio, 3 tagaça naşr va 6 000 belgigaça bölgan taklif SlideRoom orqali topşiriladi.",
     "Muddat 2027-yil 7-fevral, 23:59 (e'longa köra EST); ğolib 2027-yil yoz boşida e'lon qilinadi."
    ],
    "summary_en": "Harvard GSD's annual USD 100,000 Wheelwright Prize funds an early-career architect's travel-based research outside their home country; free entry, individuals with an accredited architecture degree from Feb 2012 or later.",
-   "summary_uz": "Harvard GSD'ning har yilgi 100 000 USD lik Wheelwright mukofoti yaş arxitektorning öz mamlakatidan taşqaridagi safarga asoslangan tadqiqotini moliyalaştiradi; iştirok bepul, 2012-yil fevralidan keyin akkreditatsiyalangan arxitektura diplomini olgan şaxslar uçun.",
+   "summary_uz": "Harvard GSD'ning har yilgi 100 000 USD lik Wheelwright mukofoti yoş arxitektorning öz mamlakatidan taşqaridagi safarga asoslangan tadqiqotini moliyalaştiradi; iştirok bepul, 2012-yil fevralida yoki undan keyin akkreditatsiyalangan arxitektura diplomini olgan şaxslar uçun.",
    "verified": "verified",
    "check_date": "2026-12-14",
    "status": "open",
    "added": "2026-12-14",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "deadline_tz": "America/New_York",
    "deadline_time_exact": true,
    "popularity": 4,
@@ -11146,14 +11144,14 @@
     -71.1097
    ],
    "prize_text_uz": "100 000 USD tadqiqot granti (taxminan ikki yillik safar asosidagi tadqiqot uçun); Harvard GSD'da ma'ruza qiliş taklifi va GSD naşrida çop etiliş imkoniyati. Grant universitet ta'lim tölovini qoplamaydi va boşqa parallel stipendiyalar bilan birga olinmaydi.",
-   "team_uz": "Faqat yakka şaxslar; songgi 15 yil içida (2012-yil fevralidan oldin emas) professional akkreditatsiyalangan arxitektura dasturini tamomlaganlar; litsenziya şart emas; fuqarolik çeklanmagan; GSD xodimlari va avval Arthur Wheelwright Traveling Fellowship olganlar qatnaşa olmaydi",
+   "team_uz": "Faqat yakka şaxslar; sönggi 15 yil içida (2012-yil fevralidan oldin emas) professional akkreditatsiyalangan arxitektura dasturini tamomlaganlar; litsenziya şart emas; fuqarolik çeklanmagan; GSD xodimlari va avval Arthur Wheelwright Traveling Fellowship olganlar qatnaşa olmaydi",
    "deliverables_uz": "CV; 10 tagaça tasvirdan iborat portfolio (alohida, sana va izohli fayllar); 3 tagaça naşr etilgan maqola PDF'da (ingliz tilida bölmasa – 2 500 belgigaça inglizça qisqaça mazmun); uy mamlakatidan taşqaridagi safar rejasini öz içiga olgan 6 000 belgigaça tadqiqot taklifi; 3 ta professional tavsiyaçi (faqat aloqa ma'lumotlari)",
    "language_uz": "Ingliz tili",
    "fee_text_uz": "Ariza tölovi yöq (GSD FAQ: röyxatdan ötiş va topşiriş bepul).",
    "deadline_note_uz": "Arizalar SlideRoom orqali 2027-yil 7-fevral (yakşanba), 23:59 gaça (GSD'ning e-flux e'loniga köra EST); hakamlar 2027-yil yanvarida e'lon qilinadi; ğolib 2027-yil yoz boşida e'lon qilinadi (aniq sana berilmagan).",
    "fee_current_uz": "Tekin",
    "flags_uz": [
-    "diplom çegarasi: professional arxitektura diplomi söngi 15 yil içida (2012-yil fevral yoki keyin) olingan bölişi kerak",
+    "diplom çegarasi: professional arxitektura diplomi sönggi 15 yil içida (2012-yil fevral yoki keyin) olingan bölişi kerak",
     "faqat yakka şaxslar – jamoa va firmalar qabul qilinmaydi",
     "tadqiqot uy mamlakatidan taşqaridagi safarni öz içiga olişi kerak",
     "rasmiy sahifada muddat vaqt zonasi körsatilmagan (23:59; e-flux e'lonida EST)"
@@ -11164,96 +11162,6 @@
   }
  ],
  "digests": [
-  {
-   "date": "2026-11-06",
-   "new_ids": [
-    "xfigura-rework-2026",
-    "buildner-next-house-usa-2027",
-    "buildner-pavilion-atlas-2027"
-   ],
-   "summary_uz": "Oçiq tanlovlar: 92 (3 yangi, 1 qayta oçildi, 1 olib taşlandi).\nYangi: Rework by xFigura (tekin); The Next House: USA 2027; Pavilion Atlas 2027 (Buildner).\nMuddati yaqin (Toşkent): Students Apartment Pavia (06.11 19:00); Puerta de Madrid Leganés (07.11 03:59); London Design Awards S2 (07.11 04:59); Kłodnica Gliwice (12.11 20:00); APE Grupo (14.11 03:59); Yong Ding Pavilion (16.11 21:00); Reuse Falerone (20.11 03:59).\nTölov oşadi: Terraviva Civic Kiosk (bugun 19:00 dan 139 €); MIPIM bepul oldindan röyxat 7-noyabrgaça; DesignVerse (11-noyabrdan); YAC Marradi (15-noyabrdan).",
-   "summary_en": "Open competitions: 92 (3 new, 1 restored, 1 removed).\nNew: Rework by xFigura (free); The Next House: USA 2027; Pavilion Atlas 2027 (Buildner).\nDeadlines soon (Tashkent): Students Apartment Pavia (06 Nov 19:00); Puerta de Madrid Leganés (07 Nov 03:59); London Design Awards S2 (07 Nov 04:59); Kłodnica Gliwice (12 Nov 20:00); APE Grupo (14 Nov 03:59); Yong Ding Pavilion (16 Nov 21:00); Reuse Falerone (20 Nov 03:59).\nFee rises: Terraviva Civic Kiosk (€139 from today 19:00); MIPIM free pre-entry until 7 Nov; DesignVerse (from 11 Nov); YAC Marradi (from 15 Nov).",
-   "removed": [
-    {
-     "name": "\"A Look into the Future\" – public-business centre and Lensiti high-rise (Kudrovo, Leningrad Region)",
-     "reason_uz": "Texnik muammo: Rasmiy sayt bugun oçilmadi (arch.lenobl.ru bloklangan); muddatni tasdiqlab bölmadi",
-     "reason_en": "Technical problem: Official page could not be opened today (arch.lenobl.ru blocked); deadline not confirmable"
-    }
-   ],
-   "verification": {
-    "checked": 89,
-    "ok": 82,
-    "fixed": 6,
-    "unreadable": 1,
-    "restored": 1,
-    "changes": [
-     {
-      "id": "terraviva-civic-kiosk",
-      "name": "The Civic Kiosk",
-      "what_en": "Fee: Standard €99 ends today 15:00 CET (19:00 Tashkent), then Late €139",
-      "what_uz": "Tölov: Standard 99 € bugun 15:00 CET (Toşkent 19:00) gaça, keyin Late 139 €"
-     },
-     {
-      "id": "archiol-urban-wildlife-habitat",
-      "name": "Urban Wildlife Habitat",
-      "what_en": "Restored to open (official page works again); fee $15 → $19 (tier 2)",
-      "what_uz": "Qayta oçildi (rasmiy sayt işlayapti); tölov 15 $ → 19 $"
-     },
-     {
-      "id": "archiol-artists-residency",
-      "name": "Artists Residency",
-      "what_en": "Current fee USD 51 → USD 53 (6–20 Nov)",
-      "what_uz": "Joriy tölov 51 $ → 53 $ (6–20 noyabr)"
-     },
-     {
-      "id": "puerta-de-madrid-leganes",
-      "name": "Puerta de Madrid sustainable district – urban planning ideas contest (Leganés)",
-      "what_en": "Paper delivery at the Madrid registry only until 14:00 on 6 Nov; online deadline 23:59 unchanged",
-      "what_uz": "Qoğoz şaklida topşiriş 6-noyabr 14:00 gaça; onlayn muddat 23:59 özgarmadi"
-     },
-     {
-      "id": "now-now-living-markets-nairobi-kisumu",
-      "name": "Living Markets: Nairobi & Kisumu",
-      "what_en": "Fee payable in ZAR or KES (M-Pesa available)",
-      "what_uz": "Tölov ZAR yoki KES da (M-Pesa mavjud)"
-     },
-     {
-      "id": "buildner-oak-moon-pavilion",
-      "name": "The Oak Moon Pavilion (Italy)",
-      "what_en": "Advance tier ended: €120 → €140 + 4.5% VAT (students €120) until 28 Jan 2027",
-      "what_uz": "Erta tarif tugadi: 120 € → 140 € +4,5% QQS (talabalar 120 €) 28.01.2027 gaça"
-     },
-     {
-      "id": "reuse-italy-convent-bussi-sul-tirino",
-      "name": "Reuse the Convent – Santa Maria di Cartignano, Bussi sul Tirino",
-      "what_en": "Early tier ended: €69 → €79 + VAT until 17 Dec",
-      "what_uz": "Erta tarif tugadi: 69 € → 79 € + QQS 17-dekabrgaça"
-     },
-     {
-      "id": "vzglyad-v-budushchee-lensiti-kudrovo",
-      "name": "\"A Look into the Future\" – public-business centre and Lensiti high-rise (Kudrovo, Leningrad Region)",
-      "what_en": "Removed: official site arch.lenobl.ru blocked today",
-      "what_uz": "Olib taşlandi: rasmiy sayt arch.lenobl.ru bugun oçilmadi"
-     }
-    ]
-   },
-   "korea": {
-    "new": [],
-    "closed": [],
-    "changes": [
-     {
-      "seq": null,
-      "what_en": "Portal operator re-confirmed (footer '© Seoul Metropolitan Gov.'); portal.check_date and korea.updated set to 2026-11-06; seqs 733-759 probed, no new items.",
-      "what_uz": "Portal operatori qayta tasdiqlandi (sayt pastida '© Seoul Metropolitan Gov.'); portal.check_date va korea.updated 2026-11-06 ga özgartirildi; 733-759 sahifalar tekşirildi, yangi tanlov yöq."
-     },
-     {
-      "seq": null,
-      "what_en": "Formatting only: verified_uz prefix 'qisman tasdiqlangan' changed to 'qisman tekşirilgan' (items 734, 735, 736, 738, 739, 728); old-letter 'bosh' changed to 'boş' in seoul-738 verified_uz.",
-      "what_uz": "Faqat formatlaş: verified_uz boşidagi 'qisman tasdiqlangan' 'qisman tekşirilgan' ga özgartirildi (734, 735, 736, 738, 739, 728); seoul-738 verified_uz da eski yozuvdagi 'bosh' 'boş' ga tözatildi."
-     }
-    ]
-   }
-  },
   {
    "date": "2026-11-07",
    "new_ids": [
@@ -13572,6 +13480,93 @@
       "id": "seoul-737",
       "what_en": "Organizer department confirmed from official SMG sources: Future Space Planning Office, Yongsan Three-Dimensional City Division (용산입체도시담당관); SMG contest page now marks it '완료'; winners list not yet found.",
       "what_uz": "Taşkilotçi bölimi rasmiy manbalardan tasdiqlandi: Kelajak makonlarini rejalaştiriş boşqarmasi, Yongsan köp qatlamli şahar bölimi (용산입체도시담당관); meriya sahifasi tanlovni '완료' deb körsatadi; ğoliblar röyxati hali topilmadi."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "new_ids": [],
+   "summary_uz": "Oçiq tanlovlar: 110. Bugun yangi tanlov qöşilmadi.\nQayta oçildi: Designverse Awards 2026–2027 (27.01.2027 gaça, 4 680 RMB).\nMuddati yaqin: Budva va Jericho — bugun; Paul Gunther Prize va AIxGaudi — 17-dekabr; Padova — 18-dekabr; LIV / TAC mukofotlari — 21-dekabr (Toşkent vaqti).\nNarxlar oşadi: EADA 16-dekabrdan; MUSE, Reuse Italy — 18-dekabrdan; Sky to Moon, DNA Paris, IADA — 18-dekabrdan keyin.\nTekşiruv: 48 ta tanlov rasmiy sahifada körildi, 61 tasi bugun körilmadi.\nKoreya: Seul portali bugun öqilmadi.",
+   "summary_en": "Open competitions: 110. No new competitions added today.\nRestored: Designverse Awards 2026–2027 (until 27 Jan 2027, RMB 4,680).\nUrgent: Budva & Jericho — today; Paul Gunther Prize & AIxGaudi — 17 Dec; Padova — 18 Dec; LIV / TAC awards — 21 Dec (Tashkent time).\nFee rises: EADA from 16 Dec; MUSE, Reuse Italy from 18 Dec; Sky to Moon, DNA Paris, IADA after 18 Dec.\nVerification: 48 competitions checked on official pages, 61 not checked today.\nKorea: the Seoul portal could not be read today.",
+   "removed": [],
+   "verification": {
+    "checked": 48,
+    "ok": 41,
+    "fixed": 7,
+    "unreadable": 0,
+    "not_checked": 61,
+    "changes": [
+     {
+      "id": "dey-memorial-competition-2026",
+      "name": "Dey Memorial Competition – memorial to those killed in the January 2026 protests in Iran",
+      "what_en": "jury not announced -> 3 members named (Gisue Hariri, Forough Kanaani, Apameh Schönauer), more to come",
+      "what_uz": "hakamlar e'lon qilinmagan -> 3 a'zo e'lon qilindi (Gisue Hariri, Forough Kanaani, Apameh Schönauer), yana qöşiladi"
+     },
+     {
+      "id": "iktr-glimpse-into-the-future-2027",
+      "name": "A Glimpse into the Future 2027 – apartment building of the future & Three Ponds park (Tyumen)",
+      "what_en": "jury not announced -> partly announced (incl. Sanjay Puri, Javad Eiraji, Timur Bashkaev, Alexander Asadov); Nomination 2 materials 'coming soon' -> partly available",
+      "what_uz": "hakamlar e'lon qilinmagan -> qisman e'lon qilindi (jumladan Sanjay Puri, Javad Eiraji, Timur Bashkaev, Alexander Asadov); 2-nominatsiya materiallari 'tez orada' -> qisman mavjud"
+     },
+     {
+      "id": "kerama-marazzi-grand-prix-2026",
+      "name": "KERAMA MARAZZI Grand Prix 2026 – award for completed interior and architecture projects (10th season)",
+      "what_en": "foreign eligibility 'not stated' -> page calls the contest 'international', but still no country rules",
+      "what_uz": "xorijliklar haqida 'aytilmagan' -> sahifada tanlov 'xalqarö deb atalgan, lekin davlat şartlari hali ham yozilmagan"
+     },
+     {
+      "id": "designverse-awards-2026-2027",
+      "name": "Designverse Awards 2026-2027",
+      "what_en": "removed -> open: official page is readable and confirms 27 Jan 2027, RMB 4,680; added one-entry fee waiver for identity-verified users",
+      "what_uz": "olib taşlangan -> oçiq: rasmiy sahifa öqildi va 2027-yil 27-yanvar, 4 680 RMB ni tasdiqlaydi; şaxsi tasdiqlangan foydalanuvçilar uçun bitta iş tekinligi qöşildi"
+     },
+     {
+      "id": "archibriefer-community-workshop-pavilion",
+      "name": "Community Workshop Pavilion",
+      "what_en": "Current fee: USD 69 -> shop shows USD 49 (schedule still lists Late USD 69 until 20 Dec)",
+      "what_uz": "Hozirgi tölov: 69 USD -> saytda 49 USD körsatilgan (jadvalda keçki tarif 69 USD, 20-dekabrgaça)"
+     },
+     {
+      "id": "titan-property-awards-2027",
+      "name": "TITAN Property Awards 2027 (Architecture, Landscape, Property Development categories)",
+      "what_en": "Key point: expired Early Bird $219 -> current Regular $229 + $30 until 20 Jan 2027",
+      "what_uz": "Asosiy band: tugagan erta narx 219 $ -> hozirgi oddiy narx 229 $ + 30 $, 2027-yil 20-yanvargaça"
+     },
+     {
+      "id": "tokyo-design-awards-2027",
+      "name": "Tokyo Design Awards 2027 (Architectural & Landscape Design categories)",
+      "what_en": "Flag: from $219 (expired) -> now $229",
+      "what_uz": "Eslatma: 219 $ dan (tugagan) -> hozir 229 $"
+     },
+     {
+      "id": "aixgaudi-gaudi-nexus",
+      "name": "AIxGaudi International Architecture Competition – 'The Gaudí Nexus'",
+      "what_en": "advanced tier described as 'now' $175 -> marked as ended 2 Dec",
+      "what_uz": "oldindan tarif 'hozir 175 $' -> 2-dekabrda tugagan deb belgilandi"
+     },
+     {
+      "id": "european-architecture-design-award-2027",
+      "name": "European Architecture Design Award (EADA) 2027 – inaugural edition",
+      "what_en": "stale wording 'submissions open only from 15 Nov' -> open since 15 Nov",
+      "what_uz": "eskirgan 'qabul 15-noyabrdan oçiladi' -> 15-noyabrdan beri oçiq"
+     },
+     {
+      "id": "wheelwright-prize-2027",
+      "name": "Wheelwright Prize 2027 – USD 100,000 research travel grant for early-career architects",
+      "what_en": "Uzbek text: degree 'after Feb 2012' -> 'in Feb 2012 or later'; spelling",
+      "what_uz": "diplom '2012-yil fevralidan keyin' -> '2012-yil fevralida yoki undan keyin'; imlo"
+     }
+    ]
+   },
+   "korea": {
+    "new": 0,
+    "closed": 0,
+    "changes": [
+     {
+      "id": "seoul-742",
+      "what_en": "Portal detail pages could not be opened on 15 Dec (client error), so new calls could not be checked. Seoul Library dates match the city's news page (copy of 11 Dec): registration until 11 Jan 2027 17:00 KST, submission 22-26 Jan 2027.",
+      "what_uz": "Portalning tanlov sahifalari 15-dekabrda oçilmadi (xato), şuning uçun yangi tanlovlar tekşirilmadi. Seul kutubxonasi muddatlari şahar yangiliklar sahifasiga (11-dekabr nusxasi) mos: röyxat 2027-yil 11-yanvar 17:00 KST gaça, topşiriş 22-26-yanvar."
      }
     ]
    }
