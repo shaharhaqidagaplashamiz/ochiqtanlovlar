@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note_uz": "Özbekistonda öqiyotgan talabalar qatnaşa oladigan xalqaro tanlovlar: davlat çeklovi yöq, talabalar uçun alohida toifa yoki sovrin bor yoki talabalar hamma bilan teng qatnaşadi.",
  "note_en": "International competitions that students studying in Uzbekistan can enter: no country restriction, and either a student category/prize or students compete on equal terms.",
  "items": [
   {
    "added": "2026-10-26",
-   "updated": "2026-12-09",
-   "check_date": "2026-10-30",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "results_date": "2027-05-18",
    "flags": [
@@ -29,7 +29,7 @@
    "registration_deadline_at": "2027-02-24T04:59:00Z",
    "submission_deadline_at": "2027-03-10T04:59:00Z",
    "deadline_tz": "America/New_York",
-   "deadline_time_exact": false,
+   "deadline_time_exact": true,
    "fee_current": "175 $ (late, until 23.02.2027)",
    "fee_current_uz": "175 $ (keçki, 23.02.2027 gaça)",
    "fee_text": "Early 135 $ until 08.12.2026; late 175 $ from 09.12.2026 to 23.02.2027. Non-refundable; one fee per project.",
@@ -57,8 +57,8 @@
    ],
    "summary_en": "Annual international ideas competition for vertical architecture; open to students from any country.",
    "summary_uz": "Vertikal arxitektura böyiça har yilgi xalqaro ğoyalar tanlovi; istalgan davlatdagi talabalar qatnaşa oladi.",
-   "verified": "verified",
-   "verified_uz": "tekşirilgan (rasmiy sayt)",
+   "verified": "partially verified: official page not reachable from our checker today; dates, fee and prizes confirmed on Competitions.archi",
+   "verified_uz": "qisman tekşirilgan: rasmiy sayt bugun tekşiruvçimizga oçilmadi; sanalar, narx va sovrinlar Competitions.archi da tasdiqlandi",
    "fee_usd": 175
   },
   {
@@ -144,7 +144,7 @@
    "fee_current": "120 € student / 140 € professional + 4.5% VAT (final tier)",
    "fee_current_uz": "120 € talaba / 140 € mutaxassis + 4,5% QQS (oxirgi bosqiç)",
    "fee_text": "Final tier until 28.10.2026: 120 € student / 140 € architect, enthusiast or company, + 4.5% VAT; single payment or 3 monthly instalments; group discount for 3+ registrations from one school. Earlier tiers have closed.",
-   "fee_text_uz": "Oxirgi bosqiç 28.10.2026 gaça: 120 € talaba / 140 € arxitektor, havaskor yoki kompaniya, + 4,5% QQS; bir yöla yoki 3 oylik bölib töläş; bir maktabdan 3+ röyxatga guruh çegirmasi. Oldingi bosqiçlar yopilgan.",
+   "fee_text_uz": "Oxirgi bosqiç 28.10.2026 gaça: 120 € talaba / 140 € arxitektor, havaskor yoki kompaniya, + 4,5% QQS; bir yöla yoki 3 oylik bölib tölaş; bir maktabdan 3+ röyxatga guruh çegirmasi. Oldingi bosqiçlar yopilgan.",
    "prize_text": "Total 10,000 €: 1st 5,000, 2nd 2,500, 3rd 1,000; Buildner Student Award 1,000 € (can be combined with a top-3 prize); Sustainability Award 500 €; 6 honourable mentions.",
    "prize_text_uz": "Jami 10 000 €: 1-örin 5 000, 2-örin 2 500, 3-örin 1 000; Buildner talabalar sovrini 1 000 € (top-3 sovrin bilan birga berilişi mumkin); barqarorlik sovrini 500 €; 6 ta faxriy yorliq.",
    "team": "Open to all, including students; no professional qualification required; individuals or teams of up to 4.",
@@ -177,8 +177,8 @@
   },
   {
    "added": "2026-10-26",
-   "updated": "2026-10-27",
-   "check_date": "2026-10-30",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "submission_type": "new_design",
    "language": "English",
@@ -197,7 +197,7 @@
    "submission_deadline": "2027-02-15",
    "registration_deadline_at": "2027-01-14T23:59:00Z",
    "submission_deadline_at": "2027-02-15T23:59:00Z",
-   "deadline_time_exact": false,
+   "deadline_time_exact": true,
    "results_date": "2027-03-30",
    "fee_current": "120 € student / 140 € professional + 4.5% VAT",
    "fee_current_uz": "120 € talaba / 140 € mutaxassis + 4,5% QQS",
@@ -209,8 +209,12 @@
    "team_uz": "Hamma uçun oçiq, talabalar ham qatnaşa oladi; malaka talab qilinmaydi; yakka yoki 4 kişigaça jamoa.",
    "deliverables": "Per the brief (site CAD plans and photos provided).",
    "deliverables_uz": "Topşiriqqa köra (joyning CAD çizmalari va suratlari beriladi).",
-   "flags": [],
-   "flags_uz": [],
+   "flags": [
+    "Registration closes 14 January"
+   ],
+   "flags_uz": [
+    "Röyxat 14-yanvarda yopiladi"
+   ],
    "key_points_en": [
     "Wine tasting room extension for a farming cooperative in Piedmont, Italy",
     "Dedicated 1,000 € Buildner Student Award",
@@ -231,12 +235,16 @@
   },
   {
    "added": "2026-10-26",
-   "updated": "2026-11-13",
-   "check_date": "2026-10-30",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "results_date": "2027-04-13",
-   "flags": [],
-   "flags_uz": [],
+   "flags": [
+    "Registration closes 21 January"
+   ],
+   "flags_uz": [
+    "Röyxat 21-yanvarda yopiladi"
+   ],
    "id": "stu-museum-of-emotions-9",
    "name": "Museum of Emotions #9",
    "organizer": "Buildner",
@@ -251,7 +259,7 @@
    "registration_deadline_at": "2027-01-21T23:59:00Z",
    "submission_deadline_at": "2027-02-22T23:59:00Z",
    "deadline_tz": "Europe/London",
-   "deadline_time_exact": false,
+   "deadline_time_exact": true,
    "fee_current": "120 € student / 140 € professional + 4.5% VAT (last-minute tier)",
    "fee_current_uz": "120 € talaba / 140 € mutaxassis + 4,5% QQS (oxirgi bosqiç)",
    "fee_text": "Advance (11.09–12.11.2026): 110 € student / 120 € architect, enthusiast or company; Last minute (13.11.2026–21.01.2027): 120 € / 140 €. All + 4.5% VAT; student rate needs a university e-mail; group discount for 3+ from one school.",
@@ -285,8 +293,8 @@
   },
   {
    "added": "2026-10-26",
-   "updated": "2026-10-26",
-   "check_date": "2026-10-27",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "results_date": "2027-07-06",
    "flags": [
@@ -314,12 +322,12 @@
    "fee_current_uz": "Röyxat 08.01.2027 da oçiladi · 60 € dan",
    "fee_text": "Per team: early 60 € (08.01–28.02.2027), normal 90 € (01.03–12.04), late 120 € (13.04–26.05); +4% processing fee.",
    "fee_text_uz": "Jamoa uçun: erta 60 € (08.01–28.02.2027), odatiy 90 € (01.03–12.04), keçki 120 € (13.04–26.05); +4% tölov xizmati.",
-   "prize_text": "1st 6,000 € + internship at Kengo Kuma & Associates; 2nd 2,000 € and 3rd 1,000 € + internships at EMBT, Adjaye Associates or SBGA; 50 awarded projects in total.",
-   "prize_text_uz": "1-örin 6 000 € + Kengo Kuma & Associates byurosida amaliyot; 2-örin 2 000 € va 3-örin 1 000 € + EMBT, Adjaye Associates yoki SBGA da amaliyot; jami 50 ta loyiha taqdirlanadi.",
+   "prize_text": "1st 6,000 € + internship at Kengo Kuma & Associates; 2nd 2,000 € and 3rd 1,000 € + internships at EMBT, Adjaye Associates or SBGA; 2 honourable mentions 100 € each; 50 awarded projects in total. No separate student prize.",
+   "prize_text_uz": "1-örin 6 000 € + Kengo Kuma & Associates byurosida amaliyot; 2-örin 2 000 € va 3-örin 1 000 € + EMBT, Adjaye Associates yoki SBGA da amaliyot; 2 ta faxriy yorliq 100 € dan; jami 50 ta loyiha taqdirlanadi. Alohida talaba sovrini yöq.",
    "team": "Open to all aged 18+; teams of 1–5, at least one member aged 35 or under; no country restrictions.",
    "team_uz": "18 yoşdan oşgan hamma uçun; 1–5 kişilik jamoa, kamida bitta a'zo 35 yoş yoki undan kiçik; davlat çeklovi yöq.",
-   "deliverables": "Per the brief (published in December 2026).",
-   "deliverables_uz": "Topşiriqqa köra (dekabr 2026 da e'lon qilinadi).",
+   "deliverables": "Per the guidelines (downloadable from the official site).",
+   "deliverables_uz": "Qoidalarga köra (rasmiy saytdan yuklab olinadi).",
    "language": "English only",
    "language_uz": "Faqat ingliz tili",
    "submission_type": "new_design",
@@ -399,15 +407,15 @@
   },
   {
    "added": "2026-10-26",
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "check_date": "2026-10-30",
    "status": "closed",
    "results_date": "2026-12-23",
    "flags": [
-    "Registration closed 6 December; registered teams submit by today, 13 December"
+    "Closed 13 December"
    ],
    "flags_uz": [
-    "Röyxat 6-dekabrda yopildi; röyxatdan ötgan jamoalar bugun, 13-dekabrgaça topşiradi"
+    "13-dekabrda yopildi"
    ],
    "id": "stu-cartesianforms",
    "name": "CartesianForms: Architecture Reimagined",
@@ -455,8 +463,8 @@
   },
   {
    "added": "2026-10-26",
-   "updated": "2026-10-26",
-   "check_date": "2026-10-28",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "results_date": null,
    "flags": [
@@ -507,14 +515,14 @@
    ],
    "summary_en": "Free student ideas competition on climate-ready living places in France's overseas islands.",
    "summary_uz": "Fransiyaning dengiz ortidagi orollarida iqlimga moslaşgan yaşaş joylari haqida talabalar uçun tekin ğoyalar tanlovi.",
-   "verified": "partially verified: official site not reachable from our checker; details from ArchUp",
-   "verified_uz": "qisman tekşirilgan: rasmiy sayt oçilmadi, ma'lumot ArchUp dan",
+   "verified": "partially verified: official site not reachable from our checker; details from ArchUp and Concours-archi",
+   "verified_uz": "qisman tekşirilgan: rasmiy sayt oçilmadi, ma'lumot ArchUp va Concours-archi dan",
    "fee_usd": 0
   },
   {
    "added": "2026-10-27",
-   "updated": "2026-12-11",
-   "check_date": "2026-10-27",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "submission_type": "new_design",
    "language": "English",
@@ -533,15 +541,15 @@
    "submission_deadline": "2027-01-18",
    "registration_deadline_at": "2026-12-10T23:59:00Z",
    "submission_deadline_at": "2027-01-18T23:59:00Z",
-   "deadline_time_exact": false,
+   "deadline_time_exact": true,
    "results_date": "2027-03-09",
-   "fee_current": "120 € student / 140 € professional + 4.5% VAT",
-   "fee_current_uz": "120 € talaba / 140 € mutaxassis + 4,5% QQS",
+   "fee_current": "Registration closed (was 120 € student / 140 € professional + 4.5% VAT)",
+   "fee_current_uz": "Röyxat yopilgan (120 € talaba / 140 € mutaxassis + 4,5% QQS edi)",
    "fee_usd": 135,
-   "fee_text": "Current tier: 120 € student / 140 € architect, enthusiast or company, + 4.5% VAT; single payment or 3 monthly instalments; student rate needs confirmation from recognised university staff; group discount for 3+ registrations from one school.",
-   "fee_text_uz": "Hozirgi bosqiç: 120 € talaba / 140 € arxitektor, havaskor yoki kompaniya, + 4,5% QQS; bir yöla yoki 3 oylik bölib töläş; talaba narxi universitet xodimi tasdiği bilan; bir maktabdan 3+ röyxatga guruh çegirmasi.",
-   "prize_text": "Total 10,000: 1st 5,000, 2nd 2,500, 3rd 1,000; Buildner Student Award 1,000; Sustainability Award 500; 6 honourable mentions (Dezeen lists the fund in €).",
-   "prize_text_uz": "Jami 10 000: 1-örin 5 000, 2-örin 2 500, 3-örin 1 000; Buildner talabalar sovrini 1 000; barqarorlik sovrini 500; 6 ta faxriy yorliq (Dezeen fondni € da körsatadi).",
+   "fee_text": "Final tier until 10.12.2026: 120 € student / 140 € architect, enthusiast or company, + 4.5% VAT. Registration is closed.",
+   "fee_text_uz": "Oxirgi bosqiç 10.12.2026 gaça: 120 € talaba / 140 € arxitektor, havaskor yoki kompaniya, + 4,5% QQS. Röyxat yopilgan.",
+   "prize_text": "Total 10,000 $: 1st 5,000, 2nd 2,500, 3rd 1,000; Buildner Student Award 1,000 $ (can be combined with a top-3 prize); Sustainability Award 500 $; 6 honourable mentions.",
+   "prize_text_uz": "Jami 10 000 $: 1-örin 5 000, 2-örin 2 500, 3-örin 1 000; Buildner talabalar sovrini 1 000 $ (top-3 sovrin bilan birga berilişi mumkin); barqarorlik sovrini 500 $; 6 ta faxriy yorliq.",
    "team": "Open to all, including students; no professional qualification required; individuals or teams of up to 4.",
    "team_uz": "Hamma uçun oçiq, talabalar ham qatnaşa oladi; malaka talab qilinmaydi; yakka yoki 4 kişigaça jamoa.",
    "deliverables": "Per the brief (submitted on the Buildner platform); entries in English.",
@@ -573,7 +581,7 @@
   },
   {
    "added": "2026-10-27",
-   "updated": "2026-12-13",
+   "updated": "2026-12-16",
    "check_date": "2026-10-30",
    "status": "closed",
    "submission_type": "new_design",
@@ -607,12 +615,10 @@
    "deliverables": "Two A1 horizontal panels (594 × 841 mm) + short descriptive text.",
    "deliverables_uz": "Ikkita gorizontal A1 panel (594 × 841 mm) + qisqa izoh matni.",
    "flags": [
-    "Late fee 139 € since 13 November",
-    "Closes today, 11 December, 15:00 CET"
+    "Closed 11 December"
    ],
    "flags_uz": [
-    "13-noyabrdan keçki narx 139 €",
-    "Bugun, 11-dekabr, 15:00 CET da yopiladi"
+    "11-dekabrda yopildi"
    ],
    "key_points_en": [
     "Contemporary housing for rural communities",
@@ -689,8 +695,8 @@
   },
   {
    "added": "2026-10-30",
-   "updated": "2026-12-13",
-   "check_date": "2026-10-30",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
    "status": "open",
    "submission_type": "new_design",
    "language": "English",
@@ -709,26 +715,24 @@
    "submission_deadline": "2027-04-30",
    "registration_deadline_at": "2027-04-30T13:00:00Z",
    "submission_deadline_at": "2027-04-30T13:00:00Z",
-   "deadline_time_exact": false,
+   "deadline_time_exact": true,
    "results_date": "2027-05-31",
    "fee_current": "89 € (early, until 29.01.2027)",
    "fee_current_uz": "89 € (erta, 29.01.2027 gaça)",
    "fee_usd": 96,
-   "fee_text": "Early 89 € (28.10.2026–29.01.2027), standard 109 € (29.01–26.03.2027), late 139 € (26.03–30.04.2027).",
-   "fee_text_uz": "Erta 89 € (28.10.2026–29.01.2027), odatiy 109 € (29.01–26.03.2027), keçki 139 € (26.03–30.04.2027).",
-   "prize_text": "Up to 8,000 $: 1st 3,000 $, 2nd 2,000 $, 3rd 1,000 $; 5 golden mentions, 10 honourable mentions, 30 finalists published; no separate student prize — students compete on equal terms.",
-   "prize_text_uz": "8 000 $ gaça: 1-örin 3 000 $, 2-örin 2 000 $, 3-örin 1 000 $; 5 ta oltin yorliq, 10 ta faxriy yorliq, 30 finalist naşr etiladi; alohida talaba sovrini yöq — talabalar teng şartda qatnaşadi.",
+   "fee_text": "Early 89 € (28.10.2026–29.01.2027), standard 109 € (29.01–26.03.2027), late 139 € (26.03–30.04.2027); VAT included; tiers change at 15:00 CET.",
+   "fee_text_uz": "Erta 89 € (28.10.2026–29.01.2027), odatiy 109 € (29.01–26.03.2027), keçki 139 € (26.03–30.04.2027); QQS içida; bosqiçlar 15:00 CET da almaşadi.",
+   "prize_text": "Total 8,000 $: 1st 3,000 $, 2nd 2,000 $, 3rd 1,000 $ (paid in euros at a fixed 1 € = 1.25 $); 5 golden mentions, 10 honourable mentions, 30 finalists published; no separate student prize — students compete on equal terms.",
+   "prize_text_uz": "Jami 8 000 $: 1-örin 3 000 $, 2-örin 2 000 $, 3-örin 1 000 $ (yevroda tölanadi, qat'iy kurs 1 € = 1,25 $); 5 ta oltin yorliq, 10 ta faxriy yorliq, 30 finalist naşr etiladi; alohida talaba sovrini yöq — talabalar teng şartda qatnaşadi.",
    "team": "Open to students, architects, designers, artists, engineers and urban planners; individuals or teams.",
    "team_uz": "Talabalar, arxitektorlar, dizaynerlar, rassomlar, muhandislar va şaharsozlar uçun oçiq; yakka yoki jamoa.",
-   "deliverables": "Two A1 horizontal panels (594 × 841 mm) + 250–500 word text.",
-   "deliverables_uz": "Ikkita gorizontal A1 panel (594 × 841 mm) + 250–500 sözlik matn.",
+   "deliverables": "Two A1 horizontal panels (594 × 841 mm) + brief text.",
+   "deliverables_uz": "Ikkita gorizontal A1 panel (594 × 841 mm) + qisqa matn.",
    "flags": [
-    "Fee rises to 109 € on 29 January",
-    "Closing time not confirmed — Terraviva usually closes at 15:00 Rome time"
+    "Fee rises to 109 € on 29 January"
    ],
    "flags_uz": [
-    "29-yanvardan narx 109 € ga oşadi",
-    "Yopiliş vaqti aniq emas — Terraviva odatda Rim vaqti bilan 15:00 da yopadi"
+    "29-yanvardan narx 109 € ga oşadi"
    ],
    "key_points_en": [
     "A two-phase family house in Funes, near Rosario, Argentina",
@@ -744,19 +748,427 @@
    ],
    "summary_en": "Terraviva ideas competition for a house that starts as a ground floor for a young couple and grows with a second level later; open to students.",
    "summary_uz": "Terravivaning uy-joy ğoyalari tanlovi: avval yoş juftlik uçun bir qavatli, keyin ikkinçi qavat bilan kengayadigan uy; talabalar qatnaşa oladi.",
-   "verified": "partially verified: official page not reachable for our checker today; dates, fees and prizes from Competitions.archi",
-   "verified_uz": "qisman tekşirilgan: rasmiy sayt bugun tekşiruvçimizga oçilmadi; sanalar, narx va sovrinlar Competitions.archi dan"
+   "verified": "verified",
+   "verified_uz": "tekşirilgan (rasmiy sayt)"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-archdaily-student-project-awards-2027",
+   "registration_deadline": null,
+   "submission_deadline": "2027-01-31",
+   "registration_deadline_at": null,
+   "submission_deadline_at": "2027-01-31T22:59:00Z",
+   "deadline_tz": "Europe/Rome",
+   "submission_type": "new_design",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "ArchDaily Student Project Awards 2027",
+   "organizer": "ArchDaily",
+   "group": "urbanism",
+   "is_free": false,
+   "kind": "award",
+   "level": "student_only",
+   "popularity": 4,
+   "official_url": "https://www.archdaily.com/campus/awards/2027",
+   "deadline_time_exact": true,
+   "results_date": null,
+   "fee_usd": null,
+   "fee_current": "No entry fee stated, but an ArchDaily Campus subscription is required — price on the official site",
+   "fee_current_uz": "Rasmiy saytda (ArchDaily Campus obunasi kerak)",
+   "fee_text": "The page states no separate entry fee; only ArchDaily Campus subscribers can submit. The subscription price is not published on the pages we could read.",
+   "fee_text_uz": "Alohida qatnaşuv badali körsatilmagan, lekin işni faqat ArchDaily Campus obunaçilari topşiradi. Obuna narxi biz körgan sahifalarda yozilmagan.",
+   "prize_text": "Student-only award: 1,500 $ cash, possible prototype built at Dropcity and shown during Milan Design Week, remote mentorship from SO? (Istanbul), publication on ArchDaily.",
+   "prize_text_uz": "Faqat talabalar uçun mukofot: 1 500 $ naqd, Dropcity da prototip qurib Milan Design Week paytida körsatiş imkoni, SO? byurosi (Istanbul) bilan masofaviy mentorlik, ArchDaily da naşr.",
+   "team": "Current undergraduate and Master's students of architecture, urban planning, landscape, interior or product design; one project per student; no country limits stated.",
+   "team_uz": "Arxitektura, şaharsozlik, landşaft, interyer yoki mahsulot dizayni böyiça hozir öqiyotgan bakalavr va magistr talabalari; har bir talabadan bitta loyiha; davlat çeklovi körsatilmagan.",
+   "deliverables": "Plans, sections and drawings; models, 3D views or renderings; statement of intent.",
+   "deliverables_uz": "Planlar, kesimlar va çizmalar; maketlar, 3D körinişlar yoki renderlar; ğoya bayoni.",
+   "flags": [
+    "ArchDaily Campus subscription required (academic e-mail and proof of enrolment)",
+    "Winners announced mid-March 2027"
+   ],
+   "flags_uz": [
+    "ArchDaily Campus obunasi şart (universitet e-poçtasi va talabalik hujjati)",
+    "Ğoliblar 2027-yil mart örtasida e'lon qilinadi"
+   ],
+   "key_points_en": [
+    "Student-only award run by the world's most-read architecture site",
+    "Theme \"Making the City\": a spatial intervention in your own urban context",
+    "1,500 $ and a possible prototype in Milan",
+    "Submissions close 31 January 2027, 23:59 CET"
+   ],
+   "key_points_uz": [
+    "Dunyodagi eng köp öqiladigan arxitektura saytining faqat talabalar uçun mukofoti",
+    "Mavzu «Making the City»: öz şahringizdagi muammoga fazoviy yeçim",
+    "1 500 $ va Milanda prototip qurilişi imkoni",
+    "Topşiriş 31-yanvar 2027, 23:59 CET da yopiladi"
+   ],
+   "summary_en": "Student award for small spatial interventions that respond to a real condition in the entrant's own city; open to enrolled students with an ArchDaily Campus account.",
+   "summary_uz": "Talabaning öz şahridagi real holatga javob beradigan kiçik fazoviy yeçimlar uçun mukofot; ArchDaily Campus obunasi bor talabalar qatnaşa oladi.",
+   "verified": "partially verified: official page checked, but the Campus subscription price is not shown there",
+   "verified_uz": "qisman tekşirilgan: rasmiy sahifa körildi, lekin Campus obunasi narxi u yerda yozilmagan"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-inspireli-pardubice-vip-lounge",
+   "registration_deadline": "2027-06-30",
+   "submission_deadline": "2027-06-30",
+   "registration_deadline_at": "2027-06-30T21:59:00Z",
+   "submission_deadline_at": "2027-06-30T21:59:00Z",
+   "deadline_tz": "Europe/Prague",
+   "submission_type": "new_design",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "VIP Club Lounge — Pardubice Arena",
+   "organizer": "INSPIRELI AWARDS · MHAP",
+   "group": "free",
+   "is_free": true,
+   "kind": "real_project",
+   "level": "student_only",
+   "popularity": 3,
+   "official_url": "https://www.inspireli.com/mhap",
+   "deadline_time_exact": false,
+   "results_date": null,
+   "fee_usd": 0,
+   "fee_current": "Free",
+   "fee_current_uz": "Tekin",
+   "fee_text": "Free",
+   "fee_text_uz": "Tekin",
+   "prize_text": "Student-only: 1st 1,500 €, 2nd 1,000 €, 3rd 800 €; the winning concept is meant to be implemented, with possible further work with the project team.",
+   "prize_text_uz": "Faqat talabalar uçun: 1-örin 1 500 €, 2-örin 1 000 €, 3-örin 800 €; ğolib ğoyani amalga oşiriş rejalaştirilgan, loyiha jamoasi bilan keyingi hamkorlik ham mumkin.",
+   "team": "Students from anywhere in the world.",
+   "team_uz": "Dunyoning istalgan davlatidagi talabalar.",
+   "deliverables": "Per the brief on the INSPIRELI site.",
+   "deliverables_uz": "INSPIRELI saytidagi topşiriqqa köra.",
+   "flags": [
+    "Results expected in the second half of 2027"
+   ],
+   "flags_uz": [
+    "Natijalar 2027-yilning ikkinçi yarmida kutiladi"
+   ],
+   "key_points_en": [
+    "Student-only and free, part of the 12th INSPIRELI AWARDS",
+    "Interior concept for the 4th-floor VIP lounge of a new arena in Pardubice, Czechia",
+    "Real client and planned implementation",
+    "Entries until 30 June 2027"
+   ],
+   "key_points_uz": [
+    "Faqat talabalar uçun va tekin, 12-INSPIRELI AWARDS doirasida",
+    "Çexiyaning Pardubice şahridagi yangi arenaning 4-qavatidagi VIP zal uçun interyer ğoyasi",
+    "Haqiqiy buyurtmaçi, amalga oşiriş rejalaştirilgan",
+    "Işlar 30-iyun 2027 gaça qabul qilinadi"
+   ],
+   "summary_en": "Free interior design competition for students: a VIP club lounge for a large new hockey arena in Pardubice.",
+   "summary_uz": "Talabalar uçun tekin interyer tanlovi: Pardubicedagi yangi katta xokkey arenasining VIP zali.",
+   "verified": "partially verified: official page not reachable from our checker; details from Competitions.archi",
+   "verified_uz": "qisman tekşirilgan: rasmiy sayt oçilmadi, ma'lumot Competitions.archi dan"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-iadc-2027",
+   "registration_deadline": "2027-03-29",
+   "submission_deadline": "2027-03-29",
+   "registration_deadline_at": "2027-03-29T20:59:00Z",
+   "submission_deadline_at": "2027-03-29T20:59:00Z",
+   "deadline_tz": "Europe/Istanbul",
+   "submission_type": "existing_ok",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "2nd International Aesthetic Design Competition (IADC2027)",
+   "organizer": "ICCAUA · Alanya University",
+   "group": "paid",
+   "is_free": false,
+   "kind": "ideas",
+   "level": "student_only",
+   "popularity": 2,
+   "official_url": "https://competitions.iccaua.com/IADC",
+   "deadline_time_exact": false,
+   "results_date": "2027-05-05",
+   "fee_usd": 27,
+   "fee_current": "25 € (until 28.02.2027)",
+   "fee_current_uz": "25 € (28.02.2027 gaça)",
+   "fee_text": "Per project: 25 € until 28.02.2027, 70 € from 01.03.2027. Non-refundable.",
+   "fee_text_uz": "Har bir loyiha uçun: 28.02.2027 gaça 25 €, 01.03.2027 dan 70 €. Qaytarilmaydi.",
+   "prize_text": "Student category only: 1st 400 €, 2nd 300 €, 3rd 100 €; up to 30 more projects get a special mention or shortlisting with certificate and publication.",
+   "prize_text_uz": "Faqat talabalar toifasi: 1-örin 400 €, 2-örin 300 €, 3-örin 100 €; yana 30 tagaça loyiha maxsus yorliq yoki qisqa röyxat sertifikati oladi va naşr etiladi.",
+   "team": "Students worldwide, individually or in teams of up to 4; teachers may take part as supervisors.",
+   "team_uz": "Dunyo böyiça talabalar, yakka yoki 4 kişigaça jamoa; öqituvçilar rahbar sifatida qatnaşişi mumkin.",
+   "deliverables": "One anonymous A2 horizontal poster (PDF, max 20 MB) + description up to 200 words + payment receipt.",
+   "deliverables_uz": "Bitta anonim gorizontal A2 poster (PDF, 20 MB gaça) + 200 sözgaça izoh + tölov çeki.",
+   "flags": [
+    "Fee rises to 70 € on 1 March",
+    "Closing time not stated"
+   ],
+   "flags_uz": [
+    "1-martdan badal 70 € ga oşadi",
+    "Yopiliş soati körsatilmagan"
+   ],
+   "key_points_en": [
+    "Runs only in a student category",
+    "Studio, graduation, research or built student projects are accepted",
+    "The cheapest paid call here: 25 € until 28 February",
+    "Only one A2 poster is needed"
+   ],
+   "key_points_uz": [
+    "Faqat talabalar toifasida ötkaziladi",
+    "Öquv, diplom, tadqiqot yoki qurilgan talaba loyihalari qabul qilinadi",
+    "Arzon badal: 28-fevralgaça 25 €",
+    "Bitta A2 poster kifoya"
+   ],
+   "summary_en": "University-run student competition on aesthetics in architecture and urban design; an existing studio or diploma project can be entered.",
+   "summary_uz": "Arxitektura va şahar dizaynida estetika haqida universitet ötkazadigan talabalar tanlovi; tayyor öquv yoki diplom loyihasini yuboriş mumkin.",
+   "verified": "partially verified: dates and rules from the official site; fee amounts from ArchUp",
+   "verified_uz": "qisman tekşirilgan: sanalar va qoidalar rasmiy saytdan; badal summasi ArchUp dan"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-unbuilt-award-2027",
+   "registration_deadline": "2027-09-15",
+   "submission_deadline": "2027-10-18",
+   "registration_deadline_at": "2027-09-15T22:59:00Z",
+   "submission_deadline_at": "2027-10-18T10:59:00Z",
+   "deadline_tz": "Europe/London",
+   "submission_type": "existing_ok",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "Buildner's Unbuilt Award 2027",
+   "organizer": "Buildner",
+   "group": "paid",
+   "is_free": false,
+   "kind": "award",
+   "level": "student_prize",
+   "popularity": 4,
+   "official_url": "https://architecturecompetitions.com/unbuilt2027/",
+   "deadline_time_exact": true,
+   "results_date": "2027-12-07",
+   "fee_usd": 73,
+   "fee_current": "65 € student / 75 € professional + 4.5% VAT (early, until 04.02.2027)",
+   "fee_current_uz": "65 € talaba / 75 € mutaxassis + 4,5% QQS (erta, 04.02.2027 gaça)",
+   "fee_text": "Early 65 € student / 75 € professional (24.09.2026–04.02.2027); advanced 85 € / 105 € (05.02–06.05); last minute 120 € / 140 € (07.05–15.09.2027); + 4.5% VAT; 3 monthly instalments possible. Student rate needs confirmation from university staff.",
+   "fee_text_uz": "Erta 65 € talaba / 75 € mutaxassis (24.09.2026–04.02.2027); ilgari 85 € / 105 € (05.02–06.05); oxirgi 120 € / 140 € (07.05–15.09.2027); + 4,5% QQS; 3 oyga bölib tölaş mumkin. Talaba narxi universitet xodimi tasdiği bilan.",
+   "prize_text": "Total 50,000 €: student prize 2,500 € in each of 3 categories; small, medium and large category winners 10,000 € each; best presentation 5,000 €; 5 honourable mentions of 500 € per category.",
+   "prize_text_uz": "Jami 50 000 €: 3 ta toifaning har birida 2 500 € talabalar sovrini; kiçik, örta va katta toifa ğoliblariga 10 000 € dan; eng yaxşi taqdimot 5 000 €; har toifada 500 € dan 5 ta faxriy yorliq.",
+   "team": "Open to all, including students; no professional qualification or location limits.",
+   "team_uz": "Hamma uçun oçiq, talabalar ham qatnaşa oladi; malaka va davlat çeklovi yöq.",
+   "deliverables": "One unbuilt project in a size category: small (up to 100 m²), medium (101–999 m²) or large (over 1,000 m²); details in the brief.",
+   "deliverables_uz": "Hajm böyiça bitta qurilmagan loyiha: kiçik (100 m² gaça), örta (101–999 m²) yoki katta (1 000 m² dan ortiq); tafsilotlar topşiriqda.",
+   "flags": [
+    "Early fee until 4 February",
+    "Submission closes at 11:59 London time, not midnight"
+   ],
+   "flags_uz": [
+    "Erta narx 4-fevralgaça",
+    "Topşiriş London vaqti bilan 11:59 da yopiladi (yarim tunda emas)"
+   ],
+   "key_points_en": [
+    "Enter a finished studio or diploma project that was never built",
+    "Three student prizes of 2,500 € each",
+    "Lowest student fee of the open Buildner calls listed here",
+    "Winners appear in the Unbuilt book and on ArchDaily"
+   ],
+   "key_points_uz": [
+    "Qurilmagan tayyor öquv yoki diplom loyihasini yuboriş mumkin",
+    "Har biri 2 500 € dan uçta talabalar sovrini",
+    "Bu röyxatdagi Buildner tanlovlari içida talabalar uçun eng arzoni",
+    "Ğoliblar Unbuilt kitobida va ArchDaily da çiqadi"
+   ],
+   "summary_en": "Buildner's award for architecture that exists only on paper, with a separate student prize in every size category.",
+   "summary_uz": "Faqat qoğozda qolgan loyihalar uçun Buildner mukofoti; har bir hajm toifasida alohida talabalar sovrini bor.",
+   "verified": "verified",
+   "verified_uz": "tekşirilgan (rasmiy sayt)"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-oak-moon-pavilion",
+   "registration_deadline": "2027-01-28",
+   "submission_deadline": "2027-03-01",
+   "registration_deadline_at": "2027-01-28T23:59:00Z",
+   "submission_deadline_at": "2027-03-01T23:59:00Z",
+   "deadline_tz": "Europe/London",
+   "submission_type": "new_design",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "The Oak Moon Pavilion",
+   "organizer": "Buildner · Yoga Farm Italy",
+   "group": "paid",
+   "is_free": false,
+   "kind": "ideas",
+   "level": "student_prize",
+   "popularity": 4,
+   "official_url": "https://architecturecompetitions.com/oakmoonpavilion/",
+   "deadline_time_exact": true,
+   "results_date": "2027-04-20",
+   "fee_usd": 135,
+   "fee_current": "120 € student / 140 € professional + 4.5% VAT",
+   "fee_current_uz": "120 € talaba / 140 € mutaxassis + 4,5% QQS",
+   "fee_text": "Final tier until 28.01.2027: 120 € student / 140 € professional, + 4.5% VAT. Student rate needs confirmation from university staff.",
+   "fee_text_uz": "Oxirgi bosqiç 28.01.2027 gaça: 120 € talaba / 140 € mutaxassis, + 4,5% QQS. Talaba narxi universitet xodimi tasdiği bilan.",
+   "prize_text": "Total 8,000 €: 1st 3,500, 2nd 2,000, 3rd 1,000; Buildner Student Award 1,000 €; Sustainability Award 500 €; 6 honourable mentions.",
+   "prize_text_uz": "Jami 8 000 €: 1-örin 3 500, 2-örin 2 000, 3-örin 1 000; Buildner talabalar sovrini 1 000 €; barqarorlik sovrini 500 €; 6 ta faxriy yorliq.",
+   "team": "Open to all, including students; no professional qualification required; individuals or teams of up to 4.",
+   "team_uz": "Hamma uçun oçiq, talabalar ham qatnaşa oladi; malaka talab qilinmaydi; yakka yoki 4 kişigaça jamoa.",
+   "deliverables": "Per the brief (submitted on the Buildner platform).",
+   "deliverables_uz": "Topşiriqqa köra (Buildner platformasida topşiriladi).",
+   "flags": [
+    "Registration closes 28 January"
+   ],
+   "flags_uz": [
+    "Röyxat 28-yanvarda yopiladi"
+   ],
+   "key_points_en": [
+    "Open-air timber yoga pavilion under a historic oak in central Italy",
+    "Dedicated 1,000 € Buildner Student Award",
+    "Small, clear task — manageable for students",
+    "Registration 28 January, submission 1 March 2027"
+   ],
+   "key_points_uz": [
+    "Markaziy Italiyada qadimiy eman tagidagi oçiq yoğoç yoga paviloni",
+    "Buildner talabalar uçun alohida 1 000 € sovrin",
+    "Hajmi kiçik va aniq topşiriq — talabalarga qulay",
+    "Röyxat 28-yanvar, topşiriş 1-mart 2027"
+   ],
+   "summary_en": "Buildner ideas competition for a timber yoga pavilion with a moon-shaped platform in the Italian countryside, with a separate student award.",
+   "summary_uz": "Italiya qişloğida oy şaklidagi sahnali yoğoç yoga paviloni uçun Buildner ğoyalar tanlovi; talabalar uçun alohida sovrin bor.",
+   "verified": "partially verified: dates and prizes from the official page; its fee table did not say which rate is the student one, assumed as in Buildner's other calls",
+   "verified_uz": "qisman tekşirilgan: sanalar va sovrinlar rasmiy sahifadan; talaba narxi Buildner'ning boşqa tanlovlariga qarab olindi"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-amazon-river-dwellers",
+   "registration_deadline": "2027-02-14",
+   "submission_deadline": "2027-02-17",
+   "registration_deadline_at": "2027-02-14T22:59:00Z",
+   "submission_deadline_at": "2027-02-17T22:59:00Z",
+   "deadline_tz": "Europe/Rome",
+   "submission_type": "new_design",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "Amazon River Dwellers",
+   "organizer": "YAC — Young Architects Competitions",
+   "group": "paid",
+   "is_free": false,
+   "kind": "ideas",
+   "level": "young",
+   "popularity": 4,
+   "official_url": "https://www.youngarchitectscompetitions.com/open-competitions/amazon-river-dwellers",
+   "deadline_time_exact": false,
+   "results_date": "2027-03-29",
+   "fee_usd": 86,
+   "fee_current": "65 € + 22% VAT per team (early, until 20.12.2026)",
+   "fee_current_uz": "Jamoa uçun 65 € + 22% QQS (erta, 20.12.2026 gaça)",
+   "fee_text": "Per team, + 22% VAT: early 65 € (23.11–20.12.2026), standard 85 € (21.12.2026–17.01.2027), late 115 € (18.01–14.02.2027).",
+   "fee_text_uz": "Jamoa uçun, + 22% QQS: erta 65 € (23.11–20.12.2026), odatiy 85 € (21.12.2026–17.01.2027), keçki 115 € (18.01–14.02.2027).",
+   "prize_text": "Total 15,000 €: 1st 8,000, 2nd 4,000, 3rd 2,000; 2 gold mentions of 500; 10 honourable mentions, 30 finalists; no separate student prize — students compete on equal terms.",
+   "prize_text_uz": "Jami 15 000 €: 1-örin 8 000, 2-örin 4 000, 3-örin 2 000; 500 dan 2 ta oltin yorliq; 10 ta faxriy yorliq, 30 finalist; alohida talaba sovrini yöq — talabalar teng şartda qatnaşadi.",
+   "team": "Students and professionals; at least one team member must be aged 18–35 (solo entrants too).",
+   "team_uz": "Talabalar va mutaxassislar; jamoada kamida bitta a'zo 18–35 yoşda bölişi kerak (yakka qatnaşuvçi ham).",
+   "deliverables": "Per the rules document on the YAC site.",
+   "deliverables_uz": "YAC saytidagi qoidalarga köra.",
+   "flags": [
+    "Fee rises to 85 € + VAT on 21 December",
+    "Closing time not stated"
+   ],
+   "flags_uz": [
+    "21-dekabrdan narx 85 € + QQS ga oşadi",
+    "Yopiliş soati körsatilmagan"
+   ],
+   "key_points_en": [
+    "Flood-resilient homes for river communities of the Amazon",
+    "Choose a stilt house or a floating house for 4–6 people",
+    "At least one member aged 18–35",
+    "Rules are also available in Russian"
+   ],
+   "key_points_uz": [
+    "Amazonka daryosi böyidagi jamoalar uçun toşqinga çidamli uylar",
+    "4–6 kişilik ustunli yoki suzuvçi uy tanlanadi",
+    "Kamida bitta a'zo 18–35 yoşda",
+    "Qoidalar rus tilida ham bor"
+   ],
+   "summary_en": "YAC ideas competition for flood-resilient housing along the Amazon; popular with students and young architects.",
+   "summary_uz": "Amazonka böyida toşqinga çidamli uylar uçun YAC ğoyalar tanlovi; talabalar va yoş arxitektorlar orasida maşhur.",
+   "verified": "verified",
+   "verified_uz": "tekşirilgan (rasmiy sayt)"
+  },
+  {
+   "added": "2026-12-16",
+   "updated": "2026-12-16",
+   "check_date": "2026-12-16",
+   "status": "open",
+   "id": "stu-public-lakefront",
+   "registration_deadline": "2027-05-14",
+   "submission_deadline": "2027-05-14",
+   "registration_deadline_at": "2027-05-14T13:00:00Z",
+   "submission_deadline_at": "2027-05-14T13:00:00Z",
+   "deadline_tz": "Europe/Rome",
+   "submission_type": "new_design",
+   "language": "English",
+   "language_uz": "Ingliz tili",
+   "name": "The Public Lakefront",
+   "organizer": "Terraviva Competitions",
+   "group": "urbanism",
+   "is_free": false,
+   "kind": "ideas",
+   "level": "open_all",
+   "popularity": 3,
+   "official_url": "https://www.terravivacompetitions.com/the-public-lakefront-competition-2026/",
+   "deadline_time_exact": true,
+   "results_date": "2027-06-14",
+   "fee_usd": 96,
+   "fee_current": "89 € (early, until 26.02.2027)",
+   "fee_current_uz": "89 € (erta, 26.02.2027 gaça)",
+   "fee_text": "Early 89 € (15.12.2026–26.02.2027), standard 109 € (26.02–23.04.2027), late 139 € (23.04–14.05.2027); VAT included; a 15% early discount code is shown on the official page until 28 December.",
+   "fee_text_uz": "Erta 89 € (15.12.2026–26.02.2027), odatiy 109 € (26.02–23.04.2027), keçki 139 € (23.04–14.05.2027); QQS içida; rasmiy sahifada 28-dekabrgaça 15% çegirma kodi bor.",
+   "prize_text": "Prize pool listed as 27,000 €: 1st 13,000, 2nd 8,000, 3rd 4,000; 5 golden mentions, 10 honourable mentions, 30 finalists published; no separate student prize — students compete on equal terms.",
+   "prize_text_uz": "Sovrin fondi 27 000 € deb körsatilgan: 1-örin 13 000, 2-örin 8 000, 3-örin 4 000; 5 ta oltin yorliq, 10 ta faxriy yorliq, 30 finalist naşr etiladi; alohida talaba sovrini yöq — talabalar teng şartda qatnaşadi.",
+   "team": "Open to students, architects, urbanists, designers, engineers and artists of any nationality; individuals or teams of any size.",
+   "team_uz": "Istalgan davlatdan talabalar, arxitektorlar, şaharsozlar, dizaynerlar, muhandislar va rassomlar uçun oçiq; yakka yoki istalgan hajmdagi jamoa.",
+   "deliverables": "Three A1 horizontal panels (594 × 841 mm) + short text.",
+   "deliverables_uz": "Uçta gorizontal A1 panel (594 × 841 mm) + qisqa matn.",
+   "flags": [
+    "Fee rises to 109 € on 26 February",
+    "A page footnote gives prize amounts in US dollars — check the currency in the rules"
+   ],
+   "flags_uz": [
+    "26-fevraldan narx 109 € ga oşadi",
+    "Sahifa izohida sovrinlar AQŞ dollarida berilgan — valyutani qoidalardan tekşiring"
+   ],
+   "key_points_en": [
+    "Masterplan for about one kilometre of lakeside south of Lecco, Italy",
+    "One of the larger student-accessible prize pools",
+    "Students compete on equal terms",
+    "Registration and submission close 14 May 2027, 15:00 Rome time"
+   ],
+   "key_points_uz": [
+    "Italiyaning Lecco şahri janubidagi bir kilometrça köl böyi uçun boş reja",
+    "Talabalar qatnaşa oladigan tanlovlar içida sovrini yirik",
+    "Talabalar teng şartda qatnaşadi",
+    "Röyxat va topşiriş 14-may 2027, Rim vaqti bilan 15:00 da yopiladi"
+   ],
+   "summary_en": "Terraviva ideas competition to turn a kilometre of lakeside near Lecco into everyday public space; open to students.",
+   "summary_uz": "Lecco yaqinidagi bir kilometrlik köl böyini kundalik jamoat makoniga aylantiriş uçun Terraviva ğoyalar tanlovi; talabalar qatnaşa oladi.",
+   "verified": "verified",
+   "verified_uz": "tekşirilgan (rasmiy sayt)"
   }
  ],
  "log": [
-  {
-   "date": "2026-11-08",
-   "checked": 0,
-   "fixed": 0,
-   "added": [],
-   "closed": [],
-   "notes": "Unattended run: WebFetch permission requests timed out again (4 official pages + Competitions.archi student list), so open items were not re-verified and no new calls added. No final deadlines passed; Tactical Urbanism NOW! stays listed as closed (within 30 days). Upcoming: Museum of Emotions #9 fee tier 12.11, Rural Housing II tier and UNBOX registration 13.11."
-  },
   {
    "date": "2026-11-09",
    "checked": 0,
@@ -998,6 +1410,22 @@
    "added": [],
    "closed": [],
    "notes": "Unattended run: WebFetch permission requests timed out again (eVolo, Buildner x3 tried), so no re-verification and no additions; search again listed ArchDaily Student Project Awards 2027, AIA COTE students 2027 (likely North-America-only), IIDA 2027 student competition, steel design student competition — unverifiable without fetch. No item passed its final deadline; fee tiers and flags still current; closed items all under 30 days old, kept."
+  },
+  {
+   "date": "2026-12-16",
+   "checked": 7,
+   "fixed": 9,
+   "added": [
+    "ArchDaily Student Project Awards 2027",
+    "VIP Club Lounge — Pardubice Arena",
+    "2nd International Aesthetic Design Competition (IADC2027)",
+    "Buildner's Unbuilt Award 2027",
+    "The Oak Moon Pavilion",
+    "Amazon River Dwellers",
+    "The Public Lakefront"
+   ],
+   "closed": [],
+   "notes": "Page fetching works again when official URLs are first surfaced through web search. Re-checked all 7 open items: official pages for Valli, Museum of Emotions, New York Market, Funes House, Kaira Looro; listings for eVolo and Graines d'Avenir. Funes House now verified; New York Market prizes are in USD and registration is closed; stale flags on two closed items fixed. Not added: Saint-Gobain 2027 (entry for countries without a national stage unconfirmed), Winter Stations and Tamayouz (closed), iF Student Award (not architecture-specific), Baranivka (no prizes), Sky to Moon / Brugnera / Dzepane (Terraviva already has two). Re-check next: ArchDaily Campus price, Inspireli official page, Amazon fee rises 21.12."
   }
  ]
 }
